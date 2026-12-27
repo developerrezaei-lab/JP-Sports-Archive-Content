@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "photos": {
     "Lenda Murray": {
       "path": "photos/lenda-murray.jpg",
@@ -136,6 +136,51 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "changes": "Re-encoded for the archive and cropped to fit the result header."
+    },
+    "Hadi Choopan": {
+      "path": "photos/hadi-choopan.jpg",
+      "title": "Hadi Choopan.jpg",
+      "credit": "Tasnim News Agency",
+      "source": "https://commons.wikimedia.org/wiki/File:Hadi_Choopan.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized or re-encoded for the archive. Cropped to fit some layouts."
+    },
+    "Lionel Messi": {
+      "path": "photos/lionel-messi.jpg",
+      "title": "Lionel-Messi-Argentina-2022-FIFA-World-Cup.jpg",
+      "credit": "Tasnim News Agency",
+      "source": "https://commons.wikimedia.org/wiki/File:Lionel-Messi-Argentina-2022-FIFA-World-Cup.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized or re-encoded for the archive. Cropped to fit some layouts."
+    },
+    "Rafael Nadal": {
+      "path": "photos/rafael-nadal.jpg",
+      "title": "RafaelNadal2022USOpen (cropped).jpg",
+      "credit": "350z33",
+      "source": "https://commons.wikimedia.org/wiki/File:RafaelNadal2022USOpen_%28cropped%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized or re-encoded for the archive. Cropped to fit some layouts."
+    },
+    "Carlos Alcaraz": {
+      "path": "photos/carlos-alcaraz.jpg",
+      "title": "Carlos Alcaraz Wimbledon (cropped).jpg",
+      "credit": "Neil Tilbrook",
+      "source": "https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_Wimbledon_%28cropped%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized or re-encoded for the archive. Cropped to fit some layouts."
+    },
+    "Iga Świątek": {
+      "path": "photos/iga-swiatek.jpg",
+      "title": "Iga Świątek (2023 US Open) 57.jpg",
+      "credit": "Hameltion",
+      "source": "https://commons.wikimedia.org/wiki/File:Iga_%C5%9Awi%C4%85tek_%282023_US_Open%29_57.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized or re-encoded for the archive. Cropped to fit some layouts."
     }
   },
   "results": [
@@ -423,7 +468,11 @@
       "runnerUp": "France",
       "score": "3–3; 4–2 on penalties",
       "note": "Host: Qatar",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "story": {
+        "summary": "Messi scored twice, Mbappé scored a hat-trick, and the final reached 3–3 after extra time. Gonzalo Montiel converted the decisive penalty to win Argentina's third World Cup.",
+        "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/argentina-france-2022-final-greatest-games"
+      }
     },
     {
       "id": "world-cup-m-2026",
@@ -540,7 +589,11 @@
       "runnerUp": "Netherlands",
       "score": "2–0",
       "note": "Host: France",
-      "championCountry": "United States"
+      "championCountry": "United States",
+      "story": {
+        "summary": "Rapinoe opened the scoring from the penalty spot and Rose Lavelle added a second. The win in Lyon gave the United States a fourth Women's World Cup title.",
+        "source": "https://www.ussoccer.com/stories/2019/07/usa-vs-netherlands-match-report-recap-stats-highlights"
+      }
     },
     {
       "id": "world-cup-w-2023",
@@ -553,7 +606,11 @@
       "runnerUp": "England",
       "score": "1–0",
       "note": "Host: Australia and New Zealand",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "story": {
+        "summary": "Spain lifted its first Women's World Cup after beating England 1–0 in the final in Australia. It was the first final for both teams.",
+        "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams"
+      }
     },
     {
       "id": "ballon-dor-m-1956",
@@ -1093,7 +1150,8 @@
       "year": 2009,
       "champion": "Lionel Messi",
       "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "photo": "Lionel Messi"
     },
     {
       "id": "ballon-dor-m-2010",
@@ -1103,7 +1161,8 @@
       "year": 2010,
       "champion": "Lionel Messi",
       "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "photo": "Lionel Messi"
     },
     {
       "id": "ballon-dor-m-2011",
@@ -1113,7 +1172,8 @@
       "year": 2011,
       "champion": "Lionel Messi",
       "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "photo": "Lionel Messi"
     },
     {
       "id": "ballon-dor-m-2012",
@@ -1123,7 +1183,8 @@
       "year": 2012,
       "champion": "Lionel Messi",
       "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "photo": "Lionel Messi"
     },
     {
       "id": "ballon-dor-m-2013",
@@ -1153,7 +1214,8 @@
       "year": 2015,
       "champion": "Lionel Messi",
       "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "photo": "Lionel Messi"
     },
     {
       "id": "ballon-dor-m-2016",
@@ -1193,7 +1255,8 @@
       "year": 2019,
       "champion": "Lionel Messi",
       "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "photo": "Lionel Messi"
     },
     {
       "id": "ballon-dor-m-2021",
@@ -1203,7 +1266,8 @@
       "year": 2021,
       "champion": "Lionel Messi",
       "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "photo": "Lionel Messi"
     },
     {
       "id": "ballon-dor-m-2022",
@@ -1223,7 +1287,8 @@
       "year": 2023,
       "champion": "Lionel Messi",
       "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Argentina"
+      "championCountry": "Argentina",
+      "photo": "Lionel Messi"
     },
     {
       "id": "ballon-dor-m-2024",
@@ -1991,7 +2056,11 @@
       "champion": "Brandon Curry",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
       "photo": "Brandon Curry",
-      "championCountry": "United States"
+      "championCountry": "United States",
+      "story": {
+        "summary": "Brandon Curry won his first Mr. Olympia title. William Bonac placed second, and future champion Hadi Choopan finished third.",
+        "source": "https://barbend.com/2019-mr-olympia-results/"
+      }
     },
     {
       "id": "mr-olympia-2020",
@@ -2021,7 +2090,12 @@
       "year": 2022,
       "champion": "Hadi Choopan",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "championCountry": "Iran"
+      "championCountry": "Iran",
+      "photo": "Hadi Choopan",
+      "story": {
+        "summary": "Hadi Choopan won the Men's Open title. Derek Lunsford was second and Nick Walker third, while the defending champion Mamdouh Elssbiay finished fifth.",
+        "source": "https://barbend.com/news/2022-mr-olympia-scorecards/"
+      }
     },
     {
       "id": "mr-olympia-2023",
@@ -2031,7 +2105,11 @@
       "year": 2023,
       "champion": "Derek Lunsford",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "championCountry": "United States"
+      "championCountry": "United States",
+      "story": {
+        "summary": "Derek Lunsford won Men's Open in Orlando after winning Olympia's 212 division in 2021. Hadi Choopan finished second.",
+        "source": "https://barbend.com/news/2023-mr-olympia-scorecards/"
+      }
     },
     {
       "id": "mr-olympia-2024",
@@ -2472,7 +2550,11 @@
       "year": 2022,
       "champion": "Andrea Shaw",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "championCountry": "United States"
+      "championCountry": "United States",
+      "story": {
+        "summary": "Andrea Shaw earned a third consecutive Ms. Olympia title, extending her winning run that began when the competition returned in 2020.",
+        "source": "https://barbend.com/news/2022-mr-olympia-scorecards/"
+      }
     },
     {
       "id": "ms-olympia-2023",
@@ -2482,7 +2564,11 @@
       "year": 2023,
       "champion": "Andrea Shaw",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "championCountry": "United States"
+      "championCountry": "United States",
+      "story": {
+        "summary": "Andrea Shaw finished first in Orlando to win a fourth consecutive Ms. Olympia title.",
+        "source": "https://barbend.com/news/2023-mr-olympia-scorecards/"
+      }
     },
     {
       "id": "ms-olympia-2024",
@@ -2549,7 +2635,8 @@
       "runnerUp": "Dominic Thiem",
       "score": "6–4, 6–3, 6–2",
       "note": "Also known as the French Open.",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Rafael Nadal"
     },
     {
       "id": "rg-w-2018",
@@ -2647,7 +2734,8 @@
       "runnerUp": "Dominic Thiem",
       "score": "6–3, 5–7, 6–1, 6–1",
       "note": "Also known as the French Open.",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Rafael Nadal"
     },
     {
       "id": "rg-w-2019",
@@ -2696,7 +2784,8 @@
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Daniil Medvedev",
       "score": "7–5, 6–3, 5–7, 4–6, 6–4",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Rafael Nadal"
     },
     {
       "id": "uso-w-2019",
@@ -2708,7 +2797,11 @@
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Serena Williams",
       "score": "6–3, 7–5",
-      "championCountry": "Canada"
+      "championCountry": "Canada",
+      "story": {
+        "summary": "Bianca Andreescu beat Serena Williams in straight sets to become the first Canadian player to win a Grand Slam singles title.",
+        "source": "https://www.usopen.org/en_US/news/articles/2019-09-07/bianca_andreescu_historymaking_us_open_debutante_by_the_numbers.html"
+      }
     },
     {
       "id": "ao-m-2020",
@@ -2745,7 +2838,8 @@
       "runnerUp": "Novak Djokovic",
       "score": "6–0, 6–2, 7–5",
       "note": "Also known as the French Open.",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Rafael Nadal"
     },
     {
       "id": "rg-w-2020",
@@ -2758,7 +2852,8 @@
       "runnerUp": "Sofia Kenin",
       "score": "6–4, 6–1",
       "note": "Also known as the French Open.",
-      "championCountry": "Poland"
+      "championCountry": "Poland",
+      "photo": "Iga Świątek"
     },
     {
       "id": "uso-m-2020",
@@ -2880,7 +2975,11 @@
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Leylah Fernandez",
       "score": "6–4, 6–3",
-      "championCountry": "United Kingdom"
+      "championCountry": "United Kingdom",
+      "story": {
+        "summary": "Emma Raducanu beat Leylah Fernandez without dropping a set and became the first qualifier to win a Grand Slam singles title.",
+        "source": "https://www.usopen.org/en_US/news/articles/2021-09-11/qualifier_emma_raducanu_completes_2021_us_open_dream_run.html"
+      }
     },
     {
       "id": "ao-m-2022",
@@ -2892,7 +2991,12 @@
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Daniil Medvedev",
       "score": "2–6, 6–7(5), 6–4, 6–4, 7–5",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Rafael Nadal",
+      "story": {
+        "summary": "Nadal came back from two sets down against Daniil Medvedev to win his second Australian Open and become the first man to reach 21 major singles titles.",
+        "source": "https://www.world.tennis/en/news-and-media/articles/nadal-clinches-historic-21st-grand-slam-title-with-epic-victory-against-medvedev/"
+      }
     },
     {
       "id": "ao-w-2022",
@@ -2904,7 +3008,11 @@
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Danielle Collins",
       "score": "6–3, 7–6(2)",
-      "championCountry": "Australia"
+      "championCountry": "Australia",
+      "story": {
+        "summary": "Ashleigh Barty came back from 5–1 down in the second set against Danielle Collins. She became the first Australian in 44 years to win a women's singles title at the Australian Open.",
+        "source": "https://www.usopen.org/en_US/news/articles/2022-01-29/ashleigh_barty_wins_australian_open_first_aussie_in_44_years_to_win_womens_singles_title_at_home.html"
+      }
     },
     {
       "id": "rg-m-2022",
@@ -2917,7 +3025,12 @@
       "runnerUp": "Casper Ruud",
       "score": "6–3, 6–3, 6–0",
       "note": "Also known as the French Open.",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Rafael Nadal",
+      "story": {
+        "summary": "Nadal beat Casper Ruud in straight sets for his 14th title at Roland Garros. It was his 22nd and final major singles title.",
+        "source": "https://www.world.tennis/en/news-and-media/articles/nadal-sees-off-ruud-to-win-14th-roland-garros-crown/"
+      }
     },
     {
       "id": "rg-w-2022",
@@ -2930,7 +3043,12 @@
       "runnerUp": "Coco Gauff",
       "score": "6–1, 6–3",
       "note": "Also known as the French Open.",
-      "championCountry": "Poland"
+      "championCountry": "Poland",
+      "photo": "Iga Świątek",
+      "story": {
+        "summary": "Świątek defeated Coco Gauff to win a second Roland Garros title and extend her winning streak to 35 matches.",
+        "source": "https://www.rolandgarros.com/en-us/article/rg2022-swiatek-gauff-final-report"
+      }
     },
     {
       "id": "wim-m-2022",
@@ -2966,7 +3084,12 @@
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Casper Ruud",
       "score": "6–4, 2–6, 7–6(1), 6–3",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Carlos Alcaraz",
+      "story": {
+        "summary": "Carlos Alcaraz defeated Casper Ruud to win his first major singles title. At 19, he also became the youngest No. 1 in the history of the ATP rankings.",
+        "source": "https://www.usopen.org/en_US/news/articles/2022-09-11/milestone_moments_at_the_2022_us_open.html"
+      }
     },
     {
       "id": "uso-w-2022",
@@ -2978,7 +3101,8 @@
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Ons Jabeur",
       "score": "6–2, 7–6(5)",
-      "championCountry": "Poland"
+      "championCountry": "Poland",
+      "photo": "Iga Świątek"
     },
     {
       "id": "ao-m-2023",
@@ -3028,7 +3152,8 @@
       "runnerUp": "Karolína Muchová",
       "score": "6–2, 5–7, 6–4",
       "note": "Also known as the French Open.",
-      "championCountry": "Poland"
+      "championCountry": "Poland",
+      "photo": "Iga Świątek"
     },
     {
       "id": "wim-m-2023",
@@ -3040,7 +3165,8 @@
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Novak Djokovic",
       "score": "1–6, 7–6(6), 6–1, 3–6, 6–4",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Carlos Alcaraz"
     },
     {
       "id": "wim-w-2023",
@@ -3113,7 +3239,8 @@
       "runnerUp": "Alexander Zverev",
       "score": "6–3, 2–6, 5–7, 6–1, 6–2",
       "note": "Also known as the French Open.",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Carlos Alcaraz"
     },
     {
       "id": "rg-w-2024",
@@ -3126,7 +3253,8 @@
       "runnerUp": "Jasmine Paolini",
       "score": "6–2, 6–1",
       "note": "Also known as the French Open.",
-      "championCountry": "Poland"
+      "championCountry": "Poland",
+      "photo": "Iga Świątek"
     },
     {
       "id": "wim-m-2024",
@@ -3138,7 +3266,8 @@
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Novak Djokovic",
       "score": "6–2, 6–2, 7–6(4)",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Carlos Alcaraz"
     },
     {
       "id": "wim-w-2024",
@@ -3211,7 +3340,8 @@
       "runnerUp": "Jannik Sinner",
       "score": "4–6, 6–7(4), 6–4, 7–6(3), 7–6(10–2)",
       "note": "Also known as the French Open.",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Carlos Alcaraz"
     },
     {
       "id": "rg-w-2025",
@@ -3248,7 +3378,8 @@
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Amanda Anisimova",
       "score": "6–0, 6–0",
-      "championCountry": "Poland"
+      "championCountry": "Poland",
+      "photo": "Iga Świątek"
     },
     {
       "id": "uso-m-2025",
@@ -3260,7 +3391,8 @@
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Jannik Sinner",
       "score": "6–2, 3–6, 6–1, 6–4",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Carlos Alcaraz"
     },
     {
       "id": "uso-w-2025",
@@ -3284,7 +3416,8 @@
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Novak Djokovic",
       "score": "2–6, 6–2, 6–3, 7–5",
-      "championCountry": "Spain"
+      "championCountry": "Spain",
+      "photo": "Carlos Alcaraz"
     },
     {
       "id": "ao-w-2026",
