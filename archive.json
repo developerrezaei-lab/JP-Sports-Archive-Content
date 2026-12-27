@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "photos": {
     "Lenda Murray": {
       "path": "photos/lenda-murray.jpg",
@@ -113,7 +113,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Argentina",
       "score": "4–2",
-      "note": "Host: Uruguay"
+      "note": "Host: Uruguay",
+      "championCountry": "Uruguay"
     },
     {
       "id": "world-cup-m-1934",
@@ -125,7 +126,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Czechoslovakia",
       "score": "2–1 after extra time",
-      "note": "Host: Italy"
+      "note": "Host: Italy",
+      "championCountry": "Italy"
     },
     {
       "id": "world-cup-m-1938",
@@ -137,7 +139,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Hungary",
       "score": "4–2",
-      "note": "Host: France"
+      "note": "Host: France",
+      "championCountry": "Italy"
     },
     {
       "id": "world-cup-m-1950",
@@ -149,7 +152,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Brazil",
       "score": "2–1",
-      "note": "Host: Brazil. Deciding match of the final group, rather than a knockout final."
+      "note": "Host: Brazil. Deciding match of the final group, rather than a knockout final.",
+      "championCountry": "Uruguay"
     },
     {
       "id": "world-cup-m-1954",
@@ -161,7 +165,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Hungary",
       "score": "3–2",
-      "note": "Host: Switzerland"
+      "note": "Host: Switzerland",
+      "championCountry": "West Germany"
     },
     {
       "id": "world-cup-m-1958",
@@ -173,7 +178,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Sweden",
       "score": "5–2",
-      "note": "Host: Sweden"
+      "note": "Host: Sweden",
+      "championCountry": "Brazil"
     },
     {
       "id": "world-cup-m-1962",
@@ -185,7 +191,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Czechoslovakia",
       "score": "3–1",
-      "note": "Host: Chile"
+      "note": "Host: Chile",
+      "championCountry": "Brazil"
     },
     {
       "id": "world-cup-m-1966",
@@ -197,7 +204,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "West Germany",
       "score": "4–2 after extra time",
-      "note": "Host: England"
+      "note": "Host: England",
+      "championCountry": "England"
     },
     {
       "id": "world-cup-m-1970",
@@ -209,7 +217,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Italy",
       "score": "4–1",
-      "note": "Host: Mexico"
+      "note": "Host: Mexico",
+      "championCountry": "Brazil"
     },
     {
       "id": "world-cup-m-1974",
@@ -221,7 +230,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Netherlands",
       "score": "2–1",
-      "note": "Host: West Germany"
+      "note": "Host: West Germany",
+      "championCountry": "West Germany"
     },
     {
       "id": "world-cup-m-1978",
@@ -233,7 +243,8 @@
       "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
       "runnerUp": "Netherlands",
       "score": "3–1 after extra time",
-      "note": "Host: Argentina"
+      "note": "Host: Argentina",
+      "championCountry": "Argentina"
     },
     {
       "id": "world-cup-m-1982",
@@ -245,7 +256,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "West Germany",
       "score": "3–1",
-      "note": "Host: Spain"
+      "note": "Host: Spain",
+      "championCountry": "Italy"
     },
     {
       "id": "world-cup-m-1986",
@@ -257,7 +269,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "West Germany",
       "score": "3–2",
-      "note": "Host: Mexico"
+      "note": "Host: Mexico",
+      "championCountry": "Argentina"
     },
     {
       "id": "world-cup-m-1990",
@@ -269,7 +282,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "Argentina",
       "score": "1–0",
-      "note": "Host: Italy"
+      "note": "Host: Italy",
+      "championCountry": "West Germany"
     },
     {
       "id": "world-cup-m-1994",
@@ -281,7 +295,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "Italy",
       "score": "0–0; 3–2 on penalties",
-      "note": "Host: United States"
+      "note": "Host: United States",
+      "championCountry": "Brazil"
     },
     {
       "id": "world-cup-m-1998",
@@ -293,7 +308,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "Brazil",
       "score": "3–0",
-      "note": "Host: France"
+      "note": "Host: France",
+      "championCountry": "France"
     },
     {
       "id": "world-cup-m-2002",
@@ -305,7 +321,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "Germany",
       "score": "2–0",
-      "note": "Host: South Korea and Japan"
+      "note": "Host: South Korea and Japan",
+      "championCountry": "Brazil"
     },
     {
       "id": "world-cup-m-2006",
@@ -317,7 +334,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "France",
       "score": "1–1; 5–3 on penalties",
-      "note": "Host: Germany"
+      "note": "Host: Germany",
+      "championCountry": "Italy"
     },
     {
       "id": "world-cup-m-2010",
@@ -329,7 +347,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "Netherlands",
       "score": "1–0 after extra time",
-      "note": "Host: South Africa"
+      "note": "Host: South Africa",
+      "championCountry": "Spain"
     },
     {
       "id": "world-cup-m-2014",
@@ -341,7 +360,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "Argentina",
       "score": "1–0 after extra time",
-      "note": "Host: Brazil"
+      "note": "Host: Brazil",
+      "championCountry": "Germany"
     },
     {
       "id": "world-cup-m-2018",
@@ -353,7 +373,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "Croatia",
       "score": "4–2",
-      "note": "Host: Russia"
+      "note": "Host: Russia",
+      "championCountry": "France"
     },
     {
       "id": "world-cup-m-2022",
@@ -365,7 +386,8 @@
       "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
       "runnerUp": "France",
       "score": "3–3; 4–2 on penalties",
-      "note": "Host: Qatar"
+      "note": "Host: Qatar",
+      "championCountry": "Argentina"
     },
     {
       "id": "world-cup-m-2026",
@@ -377,7 +399,8 @@
       "source": "https://www.fifa.com/en/articles/final-tournament-standings",
       "runnerUp": "Argentina",
       "score": "1–0 after extra time",
-      "note": "Host: Canada, Mexico and United States"
+      "note": "Host: Canada, Mexico and United States",
+      "championCountry": "Spain"
     },
     {
       "id": "world-cup-w-1991",
@@ -389,7 +412,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "Norway",
       "score": "2–1",
-      "note": "Host: China"
+      "note": "Host: China",
+      "championCountry": "United States"
     },
     {
       "id": "world-cup-w-1995",
@@ -401,7 +425,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "Germany",
       "score": "2–0",
-      "note": "Host: Sweden"
+      "note": "Host: Sweden",
+      "championCountry": "Norway"
     },
     {
       "id": "world-cup-w-1999",
@@ -413,7 +438,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "China",
       "score": "0–0; 5–4 on penalties",
-      "note": "Host: United States"
+      "note": "Host: United States",
+      "championCountry": "United States"
     },
     {
       "id": "world-cup-w-2003",
@@ -425,7 +451,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "Sweden",
       "score": "2–1 after extra time",
-      "note": "Host: United States"
+      "note": "Host: United States",
+      "championCountry": "Germany"
     },
     {
       "id": "world-cup-w-2007",
@@ -437,7 +464,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "Brazil",
       "score": "2–0",
-      "note": "Host: China"
+      "note": "Host: China",
+      "championCountry": "Germany"
     },
     {
       "id": "world-cup-w-2011",
@@ -449,7 +477,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "United States",
       "score": "2–2; 3–1 on penalties",
-      "note": "Host: Germany"
+      "note": "Host: Germany",
+      "championCountry": "Japan"
     },
     {
       "id": "world-cup-w-2015",
@@ -461,7 +490,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "Japan",
       "score": "5–2",
-      "note": "Host: Canada"
+      "note": "Host: Canada",
+      "championCountry": "United States"
     },
     {
       "id": "world-cup-w-2019",
@@ -473,7 +503,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "Netherlands",
       "score": "2–0",
-      "note": "Host: France"
+      "note": "Host: France",
+      "championCountry": "United States"
     },
     {
       "id": "world-cup-w-2023",
@@ -485,7 +516,8 @@
       "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
       "runnerUp": "England",
       "score": "1–0",
-      "note": "Host: Australia and New Zealand"
+      "note": "Host: Australia and New Zealand",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-m-1956",
@@ -494,7 +526,8 @@
       "division": "Men",
       "year": 1956,
       "champion": "Stanley Matthews",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "England"
     },
     {
       "id": "ballon-dor-m-1957",
@@ -503,7 +536,8 @@
       "division": "Men",
       "year": 1957,
       "champion": "Alfredo Di Stéfano",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-m-1958",
@@ -512,7 +546,8 @@
       "division": "Men",
       "year": 1958,
       "champion": "Raymond Kopa",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "France"
     },
     {
       "id": "ballon-dor-m-1959",
@@ -521,7 +556,8 @@
       "division": "Men",
       "year": 1959,
       "champion": "Alfredo Di Stéfano",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-m-1960",
@@ -530,7 +566,8 @@
       "division": "Men",
       "year": 1960,
       "champion": "Luis Suárez",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-m-1961",
@@ -539,7 +576,8 @@
       "division": "Men",
       "year": 1961,
       "champion": "Omar Sívori",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Italy"
     },
     {
       "id": "ballon-dor-m-1962",
@@ -548,7 +586,8 @@
       "division": "Men",
       "year": 1962,
       "champion": "Josef Masopust",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Czechoslovakia"
     },
     {
       "id": "ballon-dor-m-1963",
@@ -557,7 +596,8 @@
       "division": "Men",
       "year": 1963,
       "champion": "Lev Yashin",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Soviet Union"
     },
     {
       "id": "ballon-dor-m-1964",
@@ -566,7 +606,8 @@
       "division": "Men",
       "year": 1964,
       "champion": "Denis Law",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Scotland"
     },
     {
       "id": "ballon-dor-m-1965",
@@ -575,7 +616,8 @@
       "division": "Men",
       "year": 1965,
       "champion": "Eusébio",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Portugal"
     },
     {
       "id": "ballon-dor-m-1966",
@@ -584,7 +626,8 @@
       "division": "Men",
       "year": 1966,
       "champion": "Bobby Charlton",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "England"
     },
     {
       "id": "ballon-dor-m-1967",
@@ -593,7 +636,8 @@
       "division": "Men",
       "year": 1967,
       "champion": "Flórián Albert",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Hungary"
     },
     {
       "id": "ballon-dor-m-1968",
@@ -602,7 +646,8 @@
       "division": "Men",
       "year": 1968,
       "champion": "George Best",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Northern Ireland"
     },
     {
       "id": "ballon-dor-m-1969",
@@ -611,7 +656,8 @@
       "division": "Men",
       "year": 1969,
       "champion": "Gianni Rivera",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Italy"
     },
     {
       "id": "ballon-dor-m-1970",
@@ -620,7 +666,8 @@
       "division": "Men",
       "year": 1970,
       "champion": "Gerd Müller",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "West Germany"
     },
     {
       "id": "ballon-dor-m-1971",
@@ -629,7 +676,8 @@
       "division": "Men",
       "year": 1971,
       "champion": "Johan Cruyff",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Netherlands"
     },
     {
       "id": "ballon-dor-m-1972",
@@ -638,7 +686,8 @@
       "division": "Men",
       "year": 1972,
       "champion": "Franz Beckenbauer",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "West Germany"
     },
     {
       "id": "ballon-dor-m-1973",
@@ -647,7 +696,8 @@
       "division": "Men",
       "year": 1973,
       "champion": "Johan Cruyff",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Netherlands"
     },
     {
       "id": "ballon-dor-m-1974",
@@ -656,7 +706,8 @@
       "division": "Men",
       "year": 1974,
       "champion": "Johan Cruyff",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Netherlands"
     },
     {
       "id": "ballon-dor-m-1975",
@@ -665,7 +716,8 @@
       "division": "Men",
       "year": 1975,
       "champion": "Oleh Blokhin",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Soviet Union"
     },
     {
       "id": "ballon-dor-m-1976",
@@ -674,7 +726,8 @@
       "division": "Men",
       "year": 1976,
       "champion": "Franz Beckenbauer",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "West Germany"
     },
     {
       "id": "ballon-dor-m-1977",
@@ -683,7 +736,8 @@
       "division": "Men",
       "year": 1977,
       "champion": "Allan Simonsen",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Denmark"
     },
     {
       "id": "ballon-dor-m-1978",
@@ -692,7 +746,8 @@
       "division": "Men",
       "year": 1978,
       "champion": "Kevin Keegan",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "England"
     },
     {
       "id": "ballon-dor-m-1979",
@@ -701,7 +756,8 @@
       "division": "Men",
       "year": 1979,
       "champion": "Kevin Keegan",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "England"
     },
     {
       "id": "ballon-dor-m-1980",
@@ -710,7 +766,8 @@
       "division": "Men",
       "year": 1980,
       "champion": "Karl-Heinz Rummenigge",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "West Germany"
     },
     {
       "id": "ballon-dor-m-1981",
@@ -719,7 +776,8 @@
       "division": "Men",
       "year": 1981,
       "champion": "Karl-Heinz Rummenigge",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "West Germany"
     },
     {
       "id": "ballon-dor-m-1982",
@@ -728,7 +786,8 @@
       "division": "Men",
       "year": 1982,
       "champion": "Paolo Rossi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Italy"
     },
     {
       "id": "ballon-dor-m-1983",
@@ -737,7 +796,8 @@
       "division": "Men",
       "year": 1983,
       "champion": "Michel Platini",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "France"
     },
     {
       "id": "ballon-dor-m-1984",
@@ -746,7 +806,8 @@
       "division": "Men",
       "year": 1984,
       "champion": "Michel Platini",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "France"
     },
     {
       "id": "ballon-dor-m-1985",
@@ -755,7 +816,8 @@
       "division": "Men",
       "year": 1985,
       "champion": "Michel Platini",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "France"
     },
     {
       "id": "ballon-dor-m-1986",
@@ -764,7 +826,8 @@
       "division": "Men",
       "year": 1986,
       "champion": "Ihor Belanov",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Soviet Union"
     },
     {
       "id": "ballon-dor-m-1987",
@@ -773,7 +836,8 @@
       "division": "Men",
       "year": 1987,
       "champion": "Ruud Gullit",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Netherlands"
     },
     {
       "id": "ballon-dor-m-1988",
@@ -782,7 +846,8 @@
       "division": "Men",
       "year": 1988,
       "champion": "Marco van Basten",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Netherlands"
     },
     {
       "id": "ballon-dor-m-1989",
@@ -791,7 +856,8 @@
       "division": "Men",
       "year": 1989,
       "champion": "Marco van Basten",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Netherlands"
     },
     {
       "id": "ballon-dor-m-1990",
@@ -800,7 +866,8 @@
       "division": "Men",
       "year": 1990,
       "champion": "Lothar Matthäus",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "West Germany"
     },
     {
       "id": "ballon-dor-m-1991",
@@ -809,7 +876,8 @@
       "division": "Men",
       "year": 1991,
       "champion": "Jean-Pierre Papin",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "France"
     },
     {
       "id": "ballon-dor-m-1992",
@@ -818,7 +886,8 @@
       "division": "Men",
       "year": 1992,
       "champion": "Marco van Basten",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Netherlands"
     },
     {
       "id": "ballon-dor-m-1993",
@@ -827,7 +896,8 @@
       "division": "Men",
       "year": 1993,
       "champion": "Roberto Baggio",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Italy"
     },
     {
       "id": "ballon-dor-m-1994",
@@ -836,7 +906,8 @@
       "division": "Men",
       "year": 1994,
       "champion": "Hristo Stoichkov",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Bulgaria"
     },
     {
       "id": "ballon-dor-m-1995",
@@ -845,7 +916,8 @@
       "division": "Men",
       "year": 1995,
       "champion": "George Weah",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Liberia"
     },
     {
       "id": "ballon-dor-m-1996",
@@ -854,7 +926,8 @@
       "division": "Men",
       "year": 1996,
       "champion": "Matthias Sammer",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Germany"
     },
     {
       "id": "ballon-dor-m-1997",
@@ -863,7 +936,8 @@
       "division": "Men",
       "year": 1997,
       "champion": "Ronaldo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Brazil"
     },
     {
       "id": "ballon-dor-m-1998",
@@ -872,7 +946,8 @@
       "division": "Men",
       "year": 1998,
       "champion": "Zinédine Zidane",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "France"
     },
     {
       "id": "ballon-dor-m-1999",
@@ -881,7 +956,8 @@
       "division": "Men",
       "year": 1999,
       "champion": "Rivaldo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Brazil"
     },
     {
       "id": "ballon-dor-m-2000",
@@ -890,7 +966,8 @@
       "division": "Men",
       "year": 2000,
       "champion": "Luís Figo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Portugal"
     },
     {
       "id": "ballon-dor-m-2001",
@@ -899,7 +976,8 @@
       "division": "Men",
       "year": 2001,
       "champion": "Michael Owen",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "England"
     },
     {
       "id": "ballon-dor-m-2002",
@@ -908,7 +986,8 @@
       "division": "Men",
       "year": 2002,
       "champion": "Ronaldo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Brazil"
     },
     {
       "id": "ballon-dor-m-2003",
@@ -917,7 +996,8 @@
       "division": "Men",
       "year": 2003,
       "champion": "Pavel Nedvěd",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Czech Republic"
     },
     {
       "id": "ballon-dor-m-2004",
@@ -926,7 +1006,8 @@
       "division": "Men",
       "year": 2004,
       "champion": "Andriy Shevchenko",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Ukraine"
     },
     {
       "id": "ballon-dor-m-2005",
@@ -935,7 +1016,8 @@
       "division": "Men",
       "year": 2005,
       "champion": "Ronaldinho",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Brazil"
     },
     {
       "id": "ballon-dor-m-2006",
@@ -944,7 +1026,8 @@
       "division": "Men",
       "year": 2006,
       "champion": "Fabio Cannavaro",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Italy"
     },
     {
       "id": "ballon-dor-m-2007",
@@ -953,7 +1036,8 @@
       "division": "Men",
       "year": 2007,
       "champion": "Kaká",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Brazil"
     },
     {
       "id": "ballon-dor-m-2008",
@@ -962,7 +1046,8 @@
       "division": "Men",
       "year": 2008,
       "champion": "Cristiano Ronaldo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Portugal"
     },
     {
       "id": "ballon-dor-m-2009",
@@ -971,7 +1056,8 @@
       "division": "Men",
       "year": 2009,
       "champion": "Lionel Messi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Argentina"
     },
     {
       "id": "ballon-dor-m-2010",
@@ -980,7 +1066,8 @@
       "division": "Men",
       "year": 2010,
       "champion": "Lionel Messi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Argentina"
     },
     {
       "id": "ballon-dor-m-2011",
@@ -989,7 +1076,8 @@
       "division": "Men",
       "year": 2011,
       "champion": "Lionel Messi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Argentina"
     },
     {
       "id": "ballon-dor-m-2012",
@@ -998,7 +1086,8 @@
       "division": "Men",
       "year": 2012,
       "champion": "Lionel Messi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Argentina"
     },
     {
       "id": "ballon-dor-m-2013",
@@ -1007,7 +1096,8 @@
       "division": "Men",
       "year": 2013,
       "champion": "Cristiano Ronaldo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Portugal"
     },
     {
       "id": "ballon-dor-m-2014",
@@ -1016,7 +1106,8 @@
       "division": "Men",
       "year": 2014,
       "champion": "Cristiano Ronaldo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Portugal"
     },
     {
       "id": "ballon-dor-m-2015",
@@ -1025,7 +1116,8 @@
       "division": "Men",
       "year": 2015,
       "champion": "Lionel Messi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Argentina"
     },
     {
       "id": "ballon-dor-m-2016",
@@ -1034,7 +1126,8 @@
       "division": "Men",
       "year": 2016,
       "champion": "Cristiano Ronaldo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Portugal"
     },
     {
       "id": "ballon-dor-m-2017",
@@ -1043,7 +1136,8 @@
       "division": "Men",
       "year": 2017,
       "champion": "Cristiano Ronaldo",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Portugal"
     },
     {
       "id": "ballon-dor-m-2018",
@@ -1052,7 +1146,8 @@
       "division": "Men",
       "year": 2018,
       "champion": "Luka Modrić",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Croatia"
     },
     {
       "id": "ballon-dor-m-2019",
@@ -1061,7 +1156,8 @@
       "division": "Men",
       "year": 2019,
       "champion": "Lionel Messi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Argentina"
     },
     {
       "id": "ballon-dor-m-2021",
@@ -1070,7 +1166,8 @@
       "division": "Men",
       "year": 2021,
       "champion": "Lionel Messi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Argentina"
     },
     {
       "id": "ballon-dor-m-2022",
@@ -1079,7 +1176,8 @@
       "division": "Men",
       "year": 2022,
       "champion": "Karim Benzema",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "France"
     },
     {
       "id": "ballon-dor-m-2023",
@@ -1088,7 +1186,8 @@
       "division": "Men",
       "year": 2023,
       "champion": "Lionel Messi",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Argentina"
     },
     {
       "id": "ballon-dor-m-2024",
@@ -1097,7 +1196,8 @@
       "division": "Men",
       "year": 2024,
       "champion": "Rodri",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-m-2025",
@@ -1106,7 +1206,8 @@
       "division": "Men",
       "year": 2025,
       "champion": "Ousmane Dembélé",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "France"
     },
     {
       "id": "ballon-dor-m-2026",
@@ -1115,7 +1216,8 @@
       "division": "Men",
       "year": 2026,
       "champion": "Harry Kane",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "England"
     },
     {
       "id": "ballon-dor-w-2018",
@@ -1124,7 +1226,8 @@
       "division": "Women",
       "year": 2018,
       "champion": "Ada Hegerberg",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Norway"
     },
     {
       "id": "ballon-dor-w-2019",
@@ -1133,7 +1236,8 @@
       "division": "Women",
       "year": 2019,
       "champion": "Megan Rapinoe",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "United States"
     },
     {
       "id": "ballon-dor-w-2021",
@@ -1142,7 +1246,8 @@
       "division": "Women",
       "year": 2021,
       "champion": "Alexia Putellas",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-w-2022",
@@ -1151,7 +1256,8 @@
       "division": "Women",
       "year": 2022,
       "champion": "Alexia Putellas",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-w-2023",
@@ -1160,7 +1266,8 @@
       "division": "Women",
       "year": 2023,
       "champion": "Aitana Bonmatí",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-w-2024",
@@ -1169,7 +1276,8 @@
       "division": "Women",
       "year": 2024,
       "champion": "Aitana Bonmatí",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-w-2025",
@@ -1178,7 +1286,8 @@
       "division": "Women",
       "year": 2025,
       "champion": "Aitana Bonmatí",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "ballon-dor-w-2026",
@@ -1187,7 +1296,8 @@
       "division": "Women",
       "year": 2026,
       "champion": "Alexia Putellas",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
+      "championCountry": "Spain"
     },
     {
       "id": "mr-olympia-1965",
@@ -1196,7 +1306,8 @@
       "division": "Men’s open",
       "year": 1965,
       "champion": "Larry Scott",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1966",
@@ -1205,7 +1316,8 @@
       "division": "Men’s open",
       "year": 1966,
       "champion": "Larry Scott",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1967",
@@ -1214,7 +1326,8 @@
       "division": "Men’s open",
       "year": 1967,
       "champion": "Sergio Oliva",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Cuba"
     },
     {
       "id": "mr-olympia-1968",
@@ -1223,7 +1336,8 @@
       "division": "Men’s open",
       "year": 1968,
       "champion": "Sergio Oliva",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Cuba"
     },
     {
       "id": "mr-olympia-1969",
@@ -1232,7 +1346,8 @@
       "division": "Men’s open",
       "year": 1969,
       "champion": "Sergio Oliva",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Cuba"
     },
     {
       "id": "mr-olympia-1970",
@@ -1242,7 +1357,8 @@
       "year": 1970,
       "champion": "Arnold Schwarzenegger",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Arnold Schwarzenegger"
+      "photo": "Arnold Schwarzenegger",
+      "championCountry": "Austria"
     },
     {
       "id": "mr-olympia-1971",
@@ -1252,7 +1368,8 @@
       "year": 1971,
       "champion": "Arnold Schwarzenegger",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Arnold Schwarzenegger"
+      "photo": "Arnold Schwarzenegger",
+      "championCountry": "Austria"
     },
     {
       "id": "mr-olympia-1972",
@@ -1262,7 +1379,8 @@
       "year": 1972,
       "champion": "Arnold Schwarzenegger",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Arnold Schwarzenegger"
+      "photo": "Arnold Schwarzenegger",
+      "championCountry": "Austria"
     },
     {
       "id": "mr-olympia-1973",
@@ -1272,7 +1390,8 @@
       "year": 1973,
       "champion": "Arnold Schwarzenegger",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Arnold Schwarzenegger"
+      "photo": "Arnold Schwarzenegger",
+      "championCountry": "Austria"
     },
     {
       "id": "mr-olympia-1974",
@@ -1282,7 +1401,8 @@
       "year": 1974,
       "champion": "Arnold Schwarzenegger",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Arnold Schwarzenegger"
+      "photo": "Arnold Schwarzenegger",
+      "championCountry": "Austria"
     },
     {
       "id": "mr-olympia-1975",
@@ -1292,7 +1412,8 @@
       "year": 1975,
       "champion": "Arnold Schwarzenegger",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Arnold Schwarzenegger"
+      "photo": "Arnold Schwarzenegger",
+      "championCountry": "Austria"
     },
     {
       "id": "mr-olympia-1976",
@@ -1301,7 +1422,8 @@
       "division": "Men’s open",
       "year": 1976,
       "champion": "Franco Columbu",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Italy"
     },
     {
       "id": "mr-olympia-1977",
@@ -1310,7 +1432,8 @@
       "division": "Men’s open",
       "year": 1977,
       "champion": "Frank Zane",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1978",
@@ -1319,7 +1442,8 @@
       "division": "Men’s open",
       "year": 1978,
       "champion": "Frank Zane",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1979",
@@ -1328,7 +1452,8 @@
       "division": "Men’s open",
       "year": 1979,
       "champion": "Frank Zane",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1980",
@@ -1338,7 +1463,8 @@
       "year": 1980,
       "champion": "Arnold Schwarzenegger",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Arnold Schwarzenegger"
+      "photo": "Arnold Schwarzenegger",
+      "championCountry": "Austria"
     },
     {
       "id": "mr-olympia-1981",
@@ -1347,7 +1473,8 @@
       "division": "Men’s open",
       "year": 1981,
       "champion": "Franco Columbu",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Italy"
     },
     {
       "id": "mr-olympia-1982",
@@ -1356,7 +1483,8 @@
       "division": "Men’s open",
       "year": 1982,
       "champion": "Chris Dickerson",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1983",
@@ -1366,7 +1494,8 @@
       "year": 1983,
       "champion": "Samir Bannout",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Samir Bannout"
+      "photo": "Samir Bannout",
+      "championCountry": "Lebanon"
     },
     {
       "id": "mr-olympia-1984",
@@ -1376,7 +1505,8 @@
       "year": 1984,
       "champion": "Lee Haney",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Lee Haney"
+      "photo": "Lee Haney",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1985",
@@ -1386,7 +1516,8 @@
       "year": 1985,
       "champion": "Lee Haney",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Lee Haney"
+      "photo": "Lee Haney",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1986",
@@ -1396,7 +1527,8 @@
       "year": 1986,
       "champion": "Lee Haney",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Lee Haney"
+      "photo": "Lee Haney",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1987",
@@ -1406,7 +1538,8 @@
       "year": 1987,
       "champion": "Lee Haney",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Lee Haney"
+      "photo": "Lee Haney",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1988",
@@ -1416,7 +1549,8 @@
       "year": 1988,
       "champion": "Lee Haney",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Lee Haney"
+      "photo": "Lee Haney",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1989",
@@ -1426,7 +1560,8 @@
       "year": 1989,
       "champion": "Lee Haney",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Lee Haney"
+      "photo": "Lee Haney",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1990",
@@ -1436,7 +1571,8 @@
       "year": 1990,
       "champion": "Lee Haney",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Lee Haney"
+      "photo": "Lee Haney",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1991",
@@ -1446,7 +1582,8 @@
       "year": 1991,
       "champion": "Lee Haney",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Lee Haney"
+      "photo": "Lee Haney",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1992",
@@ -1456,7 +1593,8 @@
       "year": 1992,
       "champion": "Dorian Yates",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Dorian Yates"
+      "photo": "Dorian Yates",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "mr-olympia-1993",
@@ -1466,7 +1604,8 @@
       "year": 1993,
       "champion": "Dorian Yates",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Dorian Yates"
+      "photo": "Dorian Yates",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "mr-olympia-1994",
@@ -1476,7 +1615,8 @@
       "year": 1994,
       "champion": "Dorian Yates",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Dorian Yates"
+      "photo": "Dorian Yates",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "mr-olympia-1995",
@@ -1486,7 +1626,8 @@
       "year": 1995,
       "champion": "Dorian Yates",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Dorian Yates"
+      "photo": "Dorian Yates",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "mr-olympia-1996",
@@ -1496,7 +1637,8 @@
       "year": 1996,
       "champion": "Dorian Yates",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Dorian Yates"
+      "photo": "Dorian Yates",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "mr-olympia-1997",
@@ -1506,7 +1648,8 @@
       "year": 1997,
       "champion": "Dorian Yates",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Dorian Yates"
+      "photo": "Dorian Yates",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "mr-olympia-1998",
@@ -1516,7 +1659,8 @@
       "year": 1998,
       "champion": "Ronnie Coleman",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Ronnie Coleman"
+      "photo": "Ronnie Coleman",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-1999",
@@ -1526,7 +1670,8 @@
       "year": 1999,
       "champion": "Ronnie Coleman",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Ronnie Coleman"
+      "photo": "Ronnie Coleman",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2000",
@@ -1536,7 +1681,8 @@
       "year": 2000,
       "champion": "Ronnie Coleman",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Ronnie Coleman"
+      "photo": "Ronnie Coleman",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2001",
@@ -1546,7 +1692,8 @@
       "year": 2001,
       "champion": "Ronnie Coleman",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Ronnie Coleman"
+      "photo": "Ronnie Coleman",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2002",
@@ -1556,7 +1703,8 @@
       "year": 2002,
       "champion": "Ronnie Coleman",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Ronnie Coleman"
+      "photo": "Ronnie Coleman",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2003",
@@ -1566,7 +1714,8 @@
       "year": 2003,
       "champion": "Ronnie Coleman",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Ronnie Coleman"
+      "photo": "Ronnie Coleman",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2004",
@@ -1576,7 +1725,8 @@
       "year": 2004,
       "champion": "Ronnie Coleman",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Ronnie Coleman"
+      "photo": "Ronnie Coleman",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2005",
@@ -1586,7 +1736,8 @@
       "year": 2005,
       "champion": "Ronnie Coleman",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Ronnie Coleman"
+      "photo": "Ronnie Coleman",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2006",
@@ -1596,7 +1747,8 @@
       "year": 2006,
       "champion": "Jay Cutler",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Jay Cutler"
+      "photo": "Jay Cutler",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2007",
@@ -1606,7 +1758,8 @@
       "year": 2007,
       "champion": "Jay Cutler",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Jay Cutler"
+      "photo": "Jay Cutler",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2008",
@@ -1615,7 +1768,8 @@
       "division": "Men’s open",
       "year": 2008,
       "champion": "Dexter Jackson",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2009",
@@ -1625,7 +1779,8 @@
       "year": 2009,
       "champion": "Jay Cutler",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Jay Cutler"
+      "photo": "Jay Cutler",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2010",
@@ -1635,7 +1790,8 @@
       "year": 2010,
       "champion": "Jay Cutler",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Jay Cutler"
+      "photo": "Jay Cutler",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2011",
@@ -1645,7 +1801,8 @@
       "year": 2011,
       "champion": "Phil Heath",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Phil Heath"
+      "photo": "Phil Heath",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2012",
@@ -1655,7 +1812,8 @@
       "year": 2012,
       "champion": "Phil Heath",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Phil Heath"
+      "photo": "Phil Heath",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2013",
@@ -1665,7 +1823,8 @@
       "year": 2013,
       "champion": "Phil Heath",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Phil Heath"
+      "photo": "Phil Heath",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2014",
@@ -1675,7 +1834,8 @@
       "year": 2014,
       "champion": "Phil Heath",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Phil Heath"
+      "photo": "Phil Heath",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2015",
@@ -1685,7 +1845,8 @@
       "year": 2015,
       "champion": "Phil Heath",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Phil Heath"
+      "photo": "Phil Heath",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2016",
@@ -1695,7 +1856,8 @@
       "year": 2016,
       "champion": "Phil Heath",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Phil Heath"
+      "photo": "Phil Heath",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2017",
@@ -1705,7 +1867,8 @@
       "year": 2017,
       "champion": "Phil Heath",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Phil Heath"
+      "photo": "Phil Heath",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2018",
@@ -1714,7 +1877,8 @@
       "division": "Men’s open",
       "year": 2018,
       "champion": "Shawn Rhoden",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Jamaica"
     },
     {
       "id": "mr-olympia-2019",
@@ -1724,7 +1888,8 @@
       "year": 2019,
       "champion": "Brandon Curry",
       "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
-      "photo": "Brandon Curry"
+      "photo": "Brandon Curry",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2020",
@@ -1733,7 +1898,8 @@
       "division": "Men’s open",
       "year": 2020,
       "champion": "Mamdouh Elssbiay",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Egypt"
     },
     {
       "id": "mr-olympia-2021",
@@ -1742,7 +1908,8 @@
       "division": "Men’s open",
       "year": 2021,
       "champion": "Mamdouh Elssbiay",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Egypt"
     },
     {
       "id": "mr-olympia-2022",
@@ -1751,7 +1918,8 @@
       "division": "Men’s open",
       "year": 2022,
       "champion": "Hadi Choopan",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "Iran"
     },
     {
       "id": "mr-olympia-2023",
@@ -1760,7 +1928,8 @@
       "division": "Men’s open",
       "year": 2023,
       "champion": "Derek Lunsford",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2024",
@@ -1769,7 +1938,8 @@
       "division": "Men’s open",
       "year": 2024,
       "champion": "Samson Dauda",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "mr-olympia-2025",
@@ -1778,7 +1948,8 @@
       "division": "Men’s open",
       "year": 2025,
       "champion": "Derek Lunsford",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "mr-olympia-2026",
@@ -1787,7 +1958,8 @@
       "division": "Men’s open",
       "year": 2026,
       "champion": "Nick Walker",
-      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1980",
@@ -1796,7 +1968,8 @@
       "division": "Women’s bodybuilding",
       "year": 1980,
       "champion": "Rachel McLish",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1981",
@@ -1806,7 +1979,8 @@
       "year": 1981,
       "champion": "Kike Elomaa",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Kike Elomaa"
+      "photo": "Kike Elomaa",
+      "championCountry": "Finland"
     },
     {
       "id": "ms-olympia-1982",
@@ -1815,7 +1989,8 @@
       "division": "Women’s bodybuilding",
       "year": 1982,
       "champion": "Rachel McLish",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1983",
@@ -1824,7 +1999,8 @@
       "division": "Women’s bodybuilding",
       "year": 1983,
       "champion": "Carla Dunlap",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1984",
@@ -1833,7 +2009,8 @@
       "division": "Women’s bodybuilding",
       "year": 1984,
       "champion": "Cory Everson",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1985",
@@ -1842,7 +2019,8 @@
       "division": "Women’s bodybuilding",
       "year": 1985,
       "champion": "Cory Everson",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1986",
@@ -1851,7 +2029,8 @@
       "division": "Women’s bodybuilding",
       "year": 1986,
       "champion": "Cory Everson",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1987",
@@ -1860,7 +2039,8 @@
       "division": "Women’s bodybuilding",
       "year": 1987,
       "champion": "Cory Everson",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1988",
@@ -1869,7 +2049,8 @@
       "division": "Women’s bodybuilding",
       "year": 1988,
       "champion": "Cory Everson",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1989",
@@ -1878,7 +2059,8 @@
       "division": "Women’s bodybuilding",
       "year": 1989,
       "champion": "Cory Everson",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1990",
@@ -1888,7 +2070,8 @@
       "year": 1990,
       "champion": "Lenda Murray",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Lenda Murray"
+      "photo": "Lenda Murray",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1991",
@@ -1898,7 +2081,8 @@
       "year": 1991,
       "champion": "Lenda Murray",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Lenda Murray"
+      "photo": "Lenda Murray",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1992",
@@ -1908,7 +2092,8 @@
       "year": 1992,
       "champion": "Lenda Murray",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Lenda Murray"
+      "photo": "Lenda Murray",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1993",
@@ -1918,7 +2103,8 @@
       "year": 1993,
       "champion": "Lenda Murray",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Lenda Murray"
+      "photo": "Lenda Murray",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1994",
@@ -1928,7 +2114,8 @@
       "year": 1994,
       "champion": "Lenda Murray",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Lenda Murray"
+      "photo": "Lenda Murray",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1995",
@@ -1938,7 +2125,8 @@
       "year": 1995,
       "champion": "Lenda Murray",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Lenda Murray"
+      "photo": "Lenda Murray",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1996",
@@ -1947,7 +2135,8 @@
       "division": "Women’s bodybuilding",
       "year": 1996,
       "champion": "Kim Chizevsky-Nicholls",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1997",
@@ -1956,7 +2145,8 @@
       "division": "Women’s bodybuilding",
       "year": 1997,
       "champion": "Kim Chizevsky-Nicholls",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1998",
@@ -1965,7 +2155,8 @@
       "division": "Women’s bodybuilding",
       "year": 1998,
       "champion": "Kim Chizevsky-Nicholls",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-1999",
@@ -1974,7 +2165,8 @@
       "division": "Women’s bodybuilding",
       "year": 1999,
       "champion": "Kim Chizevsky-Nicholls",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-hw-2000",
@@ -1984,7 +2176,8 @@
       "year": 2000,
       "champion": "Valentina Chepiga",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "note": "Heavyweight winner. No overall title was awarded."
+      "note": "Heavyweight winner. No overall title was awarded.",
+      "championCountry": "Ukraine"
     },
     {
       "id": "ms-olympia-lw-2000",
@@ -1994,7 +2187,8 @@
       "year": 2000,
       "champion": "Andrulla Blanchette",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "note": "Lightweight winner. No overall title was awarded."
+      "note": "Lightweight winner. No overall title was awarded.",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "ms-olympia-2001",
@@ -2003,7 +2197,8 @@
       "division": "Women’s bodybuilding",
       "year": 2001,
       "champion": "Juliette Bergmann",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "Netherlands"
     },
     {
       "id": "ms-olympia-2002",
@@ -2013,7 +2208,8 @@
       "year": 2002,
       "champion": "Lenda Murray",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Lenda Murray"
+      "photo": "Lenda Murray",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2003",
@@ -2023,7 +2219,8 @@
       "year": 2003,
       "champion": "Lenda Murray",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Lenda Murray"
+      "photo": "Lenda Murray",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2004",
@@ -2033,7 +2230,8 @@
       "year": 2004,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2005",
@@ -2042,7 +2240,8 @@
       "division": "Women’s bodybuilding",
       "year": 2005,
       "champion": "Yaxeni Oriquen-Garcia",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "Venezuela"
     },
     {
       "id": "ms-olympia-2006",
@@ -2052,7 +2251,8 @@
       "year": 2006,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2007",
@@ -2062,7 +2262,8 @@
       "year": 2007,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2008",
@@ -2072,7 +2273,8 @@
       "year": 2008,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2009",
@@ -2082,7 +2284,8 @@
       "year": 2009,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2010",
@@ -2092,7 +2295,8 @@
       "year": 2010,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2011",
@@ -2102,7 +2306,8 @@
       "year": 2011,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2012",
@@ -2112,7 +2317,8 @@
       "year": 2012,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2013",
@@ -2122,7 +2328,8 @@
       "year": 2013,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2014",
@@ -2132,7 +2339,8 @@
       "year": 2014,
       "champion": "Iris Kyle",
       "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
-      "photo": "Iris Kyle"
+      "photo": "Iris Kyle",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2020",
@@ -2141,7 +2349,8 @@
       "division": "Women’s bodybuilding",
       "year": 2020,
       "champion": "Andrea Shaw",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2021",
@@ -2150,7 +2359,8 @@
       "division": "Women’s bodybuilding",
       "year": 2021,
       "champion": "Andrea Shaw",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2022",
@@ -2159,7 +2369,8 @@
       "division": "Women’s bodybuilding",
       "year": 2022,
       "champion": "Andrea Shaw",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2023",
@@ -2168,7 +2379,8 @@
       "division": "Women’s bodybuilding",
       "year": 2023,
       "champion": "Andrea Shaw",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2024",
@@ -2177,7 +2389,8 @@
       "division": "Women’s bodybuilding",
       "year": 2024,
       "champion": "Andrea Shaw",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2025",
@@ -2186,7 +2399,8 @@
       "division": "Women’s bodybuilding",
       "year": 2025,
       "champion": "Andrea Shaw",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ms-olympia-2026",
@@ -2195,7 +2409,8 @@
       "division": "Women’s bodybuilding",
       "year": 2026,
       "champion": "Andrea Shaw",
-      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "championCountry": "United States"
     },
     {
       "id": "ao-m-2018",
@@ -2206,7 +2421,8 @@
       "champion": "Roger Federer",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Marin Čilić",
-      "score": "6–2, 6–7(5), 6–3, 3–6, 6–1"
+      "score": "6–2, 6–7(5), 6–3, 3–6, 6–1",
+      "championCountry": "Switzerland"
     },
     {
       "id": "ao-w-2018",
@@ -2217,7 +2433,8 @@
       "champion": "Caroline Wozniacki",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Simona Halep",
-      "score": "7–6(2), 3–6, 6–4"
+      "score": "7–6(2), 3–6, 6–4",
+      "championCountry": "Denmark"
     },
     {
       "id": "rg-m-2018",
@@ -2229,7 +2446,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Dominic Thiem",
       "score": "6–4, 6–3, 6–2",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Spain"
     },
     {
       "id": "rg-w-2018",
@@ -2241,7 +2459,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Sloane Stephens",
       "score": "3–6, 6–4, 6–1",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Romania"
     },
     {
       "id": "wim-m-2018",
@@ -2252,7 +2471,8 @@
       "champion": "Novak Djokovic",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Kevin Anderson",
-      "score": "6–2, 6–2, 7–6(3)"
+      "score": "6–2, 6–2, 7–6(3)",
+      "championCountry": "Serbia"
     },
     {
       "id": "wim-w-2018",
@@ -2263,7 +2483,8 @@
       "champion": "Angelique Kerber",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Serena Williams",
-      "score": "6–3, 6–3"
+      "score": "6–3, 6–3",
+      "championCountry": "Germany"
     },
     {
       "id": "uso-m-2018",
@@ -2274,7 +2495,8 @@
       "champion": "Novak Djokovic",
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Juan Martín del Potro",
-      "score": "6–3, 7–6(4), 6–3"
+      "score": "6–3, 7–6(4), 6–3",
+      "championCountry": "Serbia"
     },
     {
       "id": "uso-w-2018",
@@ -2285,7 +2507,8 @@
       "champion": "Naomi Osaka",
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Serena Williams",
-      "score": "6–2, 6–4"
+      "score": "6–2, 6–4",
+      "championCountry": "Japan"
     },
     {
       "id": "ao-m-2019",
@@ -2296,7 +2519,8 @@
       "champion": "Novak Djokovic",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Rafael Nadal",
-      "score": "6–3, 6–2, 6–3"
+      "score": "6–3, 6–2, 6–3",
+      "championCountry": "Serbia"
     },
     {
       "id": "ao-w-2019",
@@ -2307,7 +2531,8 @@
       "champion": "Naomi Osaka",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Petra Kvitová",
-      "score": "7–6(2), 5–7, 6–4"
+      "score": "7–6(2), 5–7, 6–4",
+      "championCountry": "Japan"
     },
     {
       "id": "rg-m-2019",
@@ -2319,7 +2544,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Dominic Thiem",
       "score": "6–3, 5–7, 6–1, 6–1",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Spain"
     },
     {
       "id": "rg-w-2019",
@@ -2331,7 +2557,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Markéta Vondroušová",
       "score": "6–1, 6–3",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Australia"
     },
     {
       "id": "wim-m-2019",
@@ -2342,7 +2569,8 @@
       "champion": "Novak Djokovic",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Roger Federer",
-      "score": "7–6(5), 1–6, 7–6(4), 4–6, 13–12(3)"
+      "score": "7–6(5), 1–6, 7–6(4), 4–6, 13–12(3)",
+      "championCountry": "Serbia"
     },
     {
       "id": "wim-w-2019",
@@ -2353,7 +2581,8 @@
       "champion": "Simona Halep",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Serena Williams",
-      "score": "6–2, 6–2"
+      "score": "6–2, 6–2",
+      "championCountry": "Romania"
     },
     {
       "id": "uso-m-2019",
@@ -2364,7 +2593,8 @@
       "champion": "Rafael Nadal",
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Daniil Medvedev",
-      "score": "7–5, 6–3, 5–7, 4–6, 6–4"
+      "score": "7–5, 6–3, 5–7, 4–6, 6–4",
+      "championCountry": "Spain"
     },
     {
       "id": "uso-w-2019",
@@ -2375,7 +2605,8 @@
       "champion": "Bianca Andreescu",
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Serena Williams",
-      "score": "6–3, 7–5"
+      "score": "6–3, 7–5",
+      "championCountry": "Canada"
     },
     {
       "id": "ao-m-2020",
@@ -2386,7 +2617,8 @@
       "champion": "Novak Djokovic",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Dominic Thiem",
-      "score": "6–4, 4–6, 2–6, 6–3, 6–4"
+      "score": "6–4, 4–6, 2–6, 6–3, 6–4",
+      "championCountry": "Serbia"
     },
     {
       "id": "ao-w-2020",
@@ -2397,7 +2629,8 @@
       "champion": "Sofia Kenin",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Garbiñe Muguruza",
-      "score": "4–6, 6–2, 6–2"
+      "score": "4–6, 6–2, 6–2",
+      "championCountry": "United States"
     },
     {
       "id": "rg-m-2020",
@@ -2409,7 +2642,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Novak Djokovic",
       "score": "6–0, 6–2, 7–5",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Spain"
     },
     {
       "id": "rg-w-2020",
@@ -2421,7 +2655,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Sofia Kenin",
       "score": "6–4, 6–1",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Poland"
     },
     {
       "id": "uso-m-2020",
@@ -2432,7 +2667,8 @@
       "champion": "Dominic Thiem",
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Alexander Zverev",
-      "score": "2–6, 4–6, 6–4, 6–3, 7–6(6)"
+      "score": "2–6, 4–6, 6–4, 6–3, 7–6(6)",
+      "championCountry": "Austria"
     },
     {
       "id": "uso-w-2020",
@@ -2443,7 +2679,8 @@
       "champion": "Naomi Osaka",
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Victoria Azarenka",
-      "score": "1–6, 6–3, 6–3"
+      "score": "1–6, 6–3, 6–3",
+      "championCountry": "Japan"
     },
     {
       "id": "ao-m-2021",
@@ -2454,7 +2691,8 @@
       "champion": "Novak Djokovic",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Daniil Medvedev",
-      "score": "7–5, 6–2, 6–2"
+      "score": "7–5, 6–2, 6–2",
+      "championCountry": "Serbia"
     },
     {
       "id": "ao-w-2021",
@@ -2465,7 +2703,8 @@
       "champion": "Naomi Osaka",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Jennifer Brady",
-      "score": "6–4, 6–3"
+      "score": "6–4, 6–3",
+      "championCountry": "Japan"
     },
     {
       "id": "rg-m-2021",
@@ -2477,7 +2716,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Stefanos Tsitsipas",
       "score": "6–7(6), 2–6, 6–3, 6–2, 6–4",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Serbia"
     },
     {
       "id": "rg-w-2021",
@@ -2489,7 +2729,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Anastasia Pavlyuchenkova",
       "score": "6–1, 2–6, 6–4",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Czech Republic"
     },
     {
       "id": "wim-m-2021",
@@ -2500,7 +2741,8 @@
       "champion": "Novak Djokovic",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Matteo Berrettini",
-      "score": "6–7(4), 6–4, 6–4, 6–3"
+      "score": "6–7(4), 6–4, 6–4, 6–3",
+      "championCountry": "Serbia"
     },
     {
       "id": "wim-w-2021",
@@ -2511,7 +2753,8 @@
       "champion": "Ashleigh Barty",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Karolína Plíšková",
-      "score": "6–3, 6–7(4), 6–3"
+      "score": "6–3, 6–7(4), 6–3",
+      "championCountry": "Australia"
     },
     {
       "id": "uso-m-2021",
@@ -2522,7 +2765,8 @@
       "champion": "Daniil Medvedev",
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Novak Djokovic",
-      "score": "6–4, 6–4, 6–4"
+      "score": "6–4, 6–4, 6–4",
+      "championCountry": "Russia"
     },
     {
       "id": "uso-w-2021",
@@ -2533,7 +2777,8 @@
       "champion": "Emma Raducanu",
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Leylah Fernandez",
-      "score": "6–4, 6–3"
+      "score": "6–4, 6–3",
+      "championCountry": "United Kingdom"
     },
     {
       "id": "ao-m-2022",
@@ -2544,7 +2789,8 @@
       "champion": "Rafael Nadal",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Daniil Medvedev",
-      "score": "2–6, 6–7(5), 6–4, 6–4, 7–5"
+      "score": "2–6, 6–7(5), 6–4, 6–4, 7–5",
+      "championCountry": "Spain"
     },
     {
       "id": "ao-w-2022",
@@ -2555,7 +2801,8 @@
       "champion": "Ashleigh Barty",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Danielle Collins",
-      "score": "6–3, 7–6(2)"
+      "score": "6–3, 7–6(2)",
+      "championCountry": "Australia"
     },
     {
       "id": "rg-m-2022",
@@ -2567,7 +2814,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Casper Ruud",
       "score": "6–3, 6–3, 6–0",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Spain"
     },
     {
       "id": "rg-w-2022",
@@ -2579,7 +2827,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Coco Gauff",
       "score": "6–1, 6–3",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Poland"
     },
     {
       "id": "wim-m-2022",
@@ -2590,7 +2839,8 @@
       "champion": "Novak Djokovic",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Nick Kyrgios",
-      "score": "4–6, 6–3, 6–4, 7–6(3)"
+      "score": "4–6, 6–3, 6–4, 7–6(3)",
+      "championCountry": "Serbia"
     },
     {
       "id": "wim-w-2022",
@@ -2601,7 +2851,8 @@
       "champion": "Elena Rybakina",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Ons Jabeur",
-      "score": "3–6, 6–2, 6–2"
+      "score": "3–6, 6–2, 6–2",
+      "championCountry": "Kazakhstan"
     },
     {
       "id": "uso-m-2022",
@@ -2612,7 +2863,8 @@
       "champion": "Carlos Alcaraz",
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Casper Ruud",
-      "score": "6–4, 2–6, 7–6(1), 6–3"
+      "score": "6–4, 2–6, 7–6(1), 6–3",
+      "championCountry": "Spain"
     },
     {
       "id": "uso-w-2022",
@@ -2623,7 +2875,8 @@
       "champion": "Iga Świątek",
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Ons Jabeur",
-      "score": "6–2, 7–6(5)"
+      "score": "6–2, 7–6(5)",
+      "championCountry": "Poland"
     },
     {
       "id": "ao-m-2023",
@@ -2634,7 +2887,8 @@
       "champion": "Novak Djokovic",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Stefanos Tsitsipas",
-      "score": "6–3, 7–6(4), 7–6(5)"
+      "score": "6–3, 7–6(4), 7–6(5)",
+      "championCountry": "Serbia"
     },
     {
       "id": "ao-w-2023",
@@ -2645,7 +2899,8 @@
       "champion": "Aryna Sabalenka",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Elena Rybakina",
-      "score": "4–6, 6–3, 6–4"
+      "score": "4–6, 6–3, 6–4",
+      "championCountry": "Belarus"
     },
     {
       "id": "rg-m-2023",
@@ -2657,7 +2912,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Casper Ruud",
       "score": "7–6(1), 6–3, 7–5",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Serbia"
     },
     {
       "id": "rg-w-2023",
@@ -2669,7 +2925,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Karolína Muchová",
       "score": "6–2, 5–7, 6–4",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Poland"
     },
     {
       "id": "wim-m-2023",
@@ -2680,7 +2937,8 @@
       "champion": "Carlos Alcaraz",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Novak Djokovic",
-      "score": "1–6, 7–6(6), 6–1, 3–6, 6–4"
+      "score": "1–6, 7–6(6), 6–1, 3–6, 6–4",
+      "championCountry": "Spain"
     },
     {
       "id": "wim-w-2023",
@@ -2691,7 +2949,8 @@
       "champion": "Markéta Vondroušová",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Ons Jabeur",
-      "score": "6–4, 6–4"
+      "score": "6–4, 6–4",
+      "championCountry": "Czech Republic"
     },
     {
       "id": "uso-m-2023",
@@ -2702,7 +2961,8 @@
       "champion": "Novak Djokovic",
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Daniil Medvedev",
-      "score": "6–3, 7–6(5), 6–3"
+      "score": "6–3, 7–6(5), 6–3",
+      "championCountry": "Serbia"
     },
     {
       "id": "uso-w-2023",
@@ -2713,7 +2973,8 @@
       "champion": "Coco Gauff",
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Aryna Sabalenka",
-      "score": "2–6, 6–3, 6–2"
+      "score": "2–6, 6–3, 6–2",
+      "championCountry": "United States"
     },
     {
       "id": "ao-m-2024",
@@ -2724,7 +2985,8 @@
       "champion": "Jannik Sinner",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Daniil Medvedev",
-      "score": "3–6, 3–6, 6–4, 6–4, 6–3"
+      "score": "3–6, 3–6, 6–4, 6–4, 6–3",
+      "championCountry": "Italy"
     },
     {
       "id": "ao-w-2024",
@@ -2735,7 +2997,8 @@
       "champion": "Aryna Sabalenka",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Zheng Qinwen",
-      "score": "6–3, 6–2"
+      "score": "6–3, 6–2",
+      "championCountry": "Belarus"
     },
     {
       "id": "rg-m-2024",
@@ -2747,7 +3010,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Alexander Zverev",
       "score": "6–3, 2–6, 5–7, 6–1, 6–2",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Spain"
     },
     {
       "id": "rg-w-2024",
@@ -2759,7 +3023,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Jasmine Paolini",
       "score": "6–2, 6–1",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Poland"
     },
     {
       "id": "wim-m-2024",
@@ -2770,7 +3035,8 @@
       "champion": "Carlos Alcaraz",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Novak Djokovic",
-      "score": "6–2, 6–2, 7–6(4)"
+      "score": "6–2, 6–2, 7–6(4)",
+      "championCountry": "Spain"
     },
     {
       "id": "wim-w-2024",
@@ -2781,7 +3047,8 @@
       "champion": "Barbora Krejčíková",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Jasmine Paolini",
-      "score": "6–2, 2–6, 6–4"
+      "score": "6–2, 2–6, 6–4",
+      "championCountry": "Czech Republic"
     },
     {
       "id": "uso-m-2024",
@@ -2792,7 +3059,8 @@
       "champion": "Jannik Sinner",
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Taylor Fritz",
-      "score": "6–3, 6–4, 7–5"
+      "score": "6–3, 6–4, 7–5",
+      "championCountry": "Italy"
     },
     {
       "id": "uso-w-2024",
@@ -2803,7 +3071,8 @@
       "champion": "Aryna Sabalenka",
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Jessica Pegula",
-      "score": "7–5, 7–5"
+      "score": "7–5, 7–5",
+      "championCountry": "Belarus"
     },
     {
       "id": "ao-m-2025",
@@ -2814,7 +3083,8 @@
       "champion": "Jannik Sinner",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Alexander Zverev",
-      "score": "6–3, 7–6(4), 6–3"
+      "score": "6–3, 7–6(4), 6–3",
+      "championCountry": "Italy"
     },
     {
       "id": "ao-w-2025",
@@ -2825,7 +3095,8 @@
       "champion": "Madison Keys",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Aryna Sabalenka",
-      "score": "6–3, 2–6, 7–5"
+      "score": "6–3, 2–6, 7–5",
+      "championCountry": "United States"
     },
     {
       "id": "rg-m-2025",
@@ -2837,7 +3108,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Jannik Sinner",
       "score": "4–6, 6–7(4), 6–4, 7–6(3), 7–6(10–2)",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Spain"
     },
     {
       "id": "rg-w-2025",
@@ -2849,7 +3121,8 @@
       "source": "https://www.rolandgarros.com/en-us/palmares",
       "runnerUp": "Aryna Sabalenka",
       "score": "6–7(5), 6–2, 6–4",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "United States"
     },
     {
       "id": "wim-m-2025",
@@ -2860,7 +3133,8 @@
       "champion": "Jannik Sinner",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Carlos Alcaraz",
-      "score": "4–6, 6–4, 6–4, 6–4"
+      "score": "4–6, 6–4, 6–4, 6–4",
+      "championCountry": "Italy"
     },
     {
       "id": "wim-w-2025",
@@ -2871,7 +3145,8 @@
       "champion": "Iga Świątek",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Amanda Anisimova",
-      "score": "6–0, 6–0"
+      "score": "6–0, 6–0",
+      "championCountry": "Poland"
     },
     {
       "id": "uso-m-2025",
@@ -2882,7 +3157,8 @@
       "champion": "Carlos Alcaraz",
       "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
       "runnerUp": "Jannik Sinner",
-      "score": "6–2, 3–6, 6–1, 6–4"
+      "score": "6–2, 3–6, 6–1, 6–4",
+      "championCountry": "Spain"
     },
     {
       "id": "uso-w-2025",
@@ -2893,7 +3169,8 @@
       "champion": "Aryna Sabalenka",
       "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
       "runnerUp": "Amanda Anisimova",
-      "score": "6–3, 7–6(3)"
+      "score": "6–3, 7–6(3)",
+      "championCountry": "Belarus"
     },
     {
       "id": "ao-m-2026",
@@ -2904,7 +3181,8 @@
       "champion": "Carlos Alcaraz",
       "source": "https://ausopen.com/history/honour-roll/mens-singles",
       "runnerUp": "Novak Djokovic",
-      "score": "2–6, 6–2, 6–3, 7–5"
+      "score": "2–6, 6–2, 6–3, 7–5",
+      "championCountry": "Spain"
     },
     {
       "id": "ao-w-2026",
@@ -2915,7 +3193,8 @@
       "champion": "Elena Rybakina",
       "source": "https://ausopen.com/history/honour-roll/womens-singles",
       "runnerUp": "Aryna Sabalenka",
-      "score": "6–4, 4–6, 6–4"
+      "score": "6–4, 4–6, 6–4",
+      "championCountry": "Kazakhstan"
     },
     {
       "id": "rg-m-2026",
@@ -2927,7 +3206,8 @@
       "source": "https://www.atptour.com/en/news/zverev-cobolli-roland-garros-2026-final-report",
       "runnerUp": "Flavio Cobolli",
       "score": "6–1, 4–6, 6–4, 6–7(5), 6–1",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Germany"
     },
     {
       "id": "rg-w-2026",
@@ -2939,7 +3219,8 @@
       "source": "https://www.wtatennis.com/news/4515090/mirras-moment-andreeva-conquers-roland-garros-for-first-grand-slam-title",
       "runnerUp": "Maja Chwalińska",
       "score": "6–3, 6–2",
-      "note": "Also known as the French Open."
+      "note": "Also known as the French Open.",
+      "championCountry": "Russia"
     },
     {
       "id": "wim-m-2026",
@@ -2950,7 +3231,8 @@
       "champion": "Jannik Sinner",
       "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
       "runnerUp": "Alexander Zverev",
-      "score": "6–7(7), 7–6(2), 6–3, 6–4"
+      "score": "6–7(7), 7–6(2), 6–3, 6–4",
+      "championCountry": "Italy"
     },
     {
       "id": "wim-w-2026",
@@ -2961,7 +3243,8 @@
       "champion": "Linda Nosková",
       "source": "https://www.wtatennis.com/news/4533700/at-21-linda-noskova-caps-brilliant-fortnight-to-become-youngest-wimbledon-champion-in-15-years-defeats-karolina-muchova",
       "runnerUp": "Karolína Muchová",
-      "score": "6–2, 5–7, 6–3"
+      "score": "6–2, 5–7, 6–3",
+      "championCountry": "Czech Republic"
     },
     {
       "id": "uso-m-2026",
@@ -2972,7 +3255,8 @@
       "champion": "Alexander Zverev",
       "source": "https://www.usopen.org/amp/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html",
       "runnerUp": "Ben Shelton",
-      "score": "6–3, 7–6(2), 5–7, 6–2"
+      "score": "6–3, 7–6(2), 5–7, 6–2",
+      "championCountry": "Germany"
     },
     {
       "id": "uso-w-2026",
@@ -2983,7 +3267,8 @@
       "champion": "Elena Rybakina",
       "source": "https://www.usopen.org/amp/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html",
       "runnerUp": "Aryna Sabalenka",
-      "score": "6–4, 5–7, 6–2"
+      "score": "6–4, 5–7, 6–2",
+      "championCountry": "Kazakhstan"
     }
   ]
 }
