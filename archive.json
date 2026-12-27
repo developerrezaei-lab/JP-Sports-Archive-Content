@@ -1,0 +1,2989 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "photos": {
+    "Lenda Murray": {
+      "path": "photos/lenda-murray.jpg",
+      "title": "Lenda Murray, cropped.jpg",
+      "credit": "Ciuffo",
+      "source": "https://commons.wikimedia.org/wiki/File:Lenda_Murray%2C_cropped.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Uses the crop published on Wikimedia Commons."
+    },
+    "Kike Elomaa": {
+      "path": "photos/kike-elomaa.jpg",
+      "title": "Kike Elomaa.jpg",
+      "credit": "Soppakanuuna",
+      "source": "https://commons.wikimedia.org/wiki/File:Kike_Elomaa.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Resized for the archive."
+    },
+    "Arnold Schwarzenegger": {
+      "path": "photos/arnold-schwarzenegger.jpg",
+      "title": "Arnold Schwarzenegger being filmed for Pumping Iron.jpg",
+      "credit": "Harry Chase / Los Angeles Times, via UCLA Library",
+      "source": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_being_filmed_for_Pumping_Iron.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized for the archive."
+    },
+    "Jay Cutler": {
+      "path": "photos/jay-cutler.jpg",
+      "title": "Jay Cutler 2016b.jpg",
+      "credit": "Paula R. Lively",
+      "source": "https://commons.wikimedia.org/wiki/File:Jay_Cutler_2016b.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized for the archive."
+    },
+    "Phil Heath": {
+      "path": "photos/phil-heath.jpg",
+      "title": "Phil Heath, Arnold Classic Europe 2014, Madrid, Spain (Ank Kumar, Infosys Limited) 02.jpg",
+      "credit": "Ank Kumar",
+      "source": "https://commons.wikimedia.org/wiki/File:Phil_Heath%2C_Arnold_Classic_Europe_2014%2C_Madrid%2C_Spain_(Ank_Kumar%2C_Infosys_Limited)_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized for the archive."
+    },
+    "Iris Kyle": {
+      "path": "photos/iris-kyle.jpg",
+      "title": "Iris Kyle posing at 2008 Ms. Olympia (cropped).jpg",
+      "credit": "Eddie Maloney",
+      "source": "https://commons.wikimedia.org/wiki/File:Iris_Kyle_posing_at_2008_Ms._Olympia_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Uses the crop published on Wikimedia Commons, resized for the archive."
+    },
+    "Ronnie Coleman": {
+      "path": "photos/ronnie-coleman.jpg",
+      "title": "2008 10 Ronnie Coleman 01.jpg",
+      "credit": "Spanish",
+      "source": "https://commons.wikimedia.org/wiki/File:2008_10_Ronnie_Coleman_01.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized for the archive."
+    },
+    "Dorian Yates": {
+      "path": "photos/dorian-yates.jpg",
+      "title": "Dorian yates.png",
+      "credit": "Beaverino",
+      "source": "https://commons.wikimedia.org/wiki/File:Dorian_yates.png",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Converted to JPEG for the archive."
+    },
+    "Lee Haney": {
+      "path": "photos/lee-haney.jpg",
+      "title": "7-4-1988 Lee Haney Mr. Olympia dal 1984 al 1991.JPG",
+      "credit": "Ciuffo",
+      "source": "https://commons.wikimedia.org/wiki/File:7-4-1988_Lee_Haney_Mr._Olympia_dal_1984_al_1991.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Original image supplied by Wikimedia Commons."
+    },
+    "Samir Bannout": {
+      "path": "photos/samir-bannout.jpg",
+      "title": "23-9-1990 Samir Bannout Mr. Olympya 1983.JPG",
+      "credit": "Ciuffo",
+      "source": "https://commons.wikimedia.org/wiki/File:23-9-1990_Samir_Bannout_Mr._Olympya_1983.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Original image supplied by Wikimedia Commons."
+    },
+    "Brandon Curry": {
+      "path": "photos/brandon-curry.jpg",
+      "title": "Brandon Curry 1.jpg",
+      "credit": "MONSTERZYM TRAINING 몬스터짐 트레이닝",
+      "source": "https://commons.wikimedia.org/wiki/File:Brandon_Curry_1.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Still from the published training video. Resized for the archive."
+    }
+  },
+  "results": [
+    {
+      "id": "world-cup-m-1930",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1930,
+      "champion": "Uruguay",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Argentina",
+      "score": "4–2",
+      "note": "Host: Uruguay"
+    },
+    {
+      "id": "world-cup-m-1934",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1934,
+      "champion": "Italy",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Czechoslovakia",
+      "score": "2–1 after extra time",
+      "note": "Host: Italy"
+    },
+    {
+      "id": "world-cup-m-1938",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1938,
+      "champion": "Italy",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Hungary",
+      "score": "4–2",
+      "note": "Host: France"
+    },
+    {
+      "id": "world-cup-m-1950",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1950,
+      "champion": "Uruguay",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Brazil",
+      "score": "2–1",
+      "note": "Host: Brazil. Deciding match of the final group, rather than a knockout final."
+    },
+    {
+      "id": "world-cup-m-1954",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1954,
+      "champion": "West Germany",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Hungary",
+      "score": "3–2",
+      "note": "Host: Switzerland"
+    },
+    {
+      "id": "world-cup-m-1958",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1958,
+      "champion": "Brazil",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Sweden",
+      "score": "5–2",
+      "note": "Host: Sweden"
+    },
+    {
+      "id": "world-cup-m-1962",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1962,
+      "champion": "Brazil",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Czechoslovakia",
+      "score": "3–1",
+      "note": "Host: Chile"
+    },
+    {
+      "id": "world-cup-m-1966",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1966,
+      "champion": "England",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "West Germany",
+      "score": "4–2 after extra time",
+      "note": "Host: England"
+    },
+    {
+      "id": "world-cup-m-1970",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1970,
+      "champion": "Brazil",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Italy",
+      "score": "4–1",
+      "note": "Host: Mexico"
+    },
+    {
+      "id": "world-cup-m-1974",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1974,
+      "champion": "West Germany",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Netherlands",
+      "score": "2–1",
+      "note": "Host: West Germany"
+    },
+    {
+      "id": "world-cup-m-1978",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1978,
+      "champion": "Argentina",
+      "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "runnerUp": "Netherlands",
+      "score": "3–1 after extra time",
+      "note": "Host: Argentina"
+    },
+    {
+      "id": "world-cup-m-1982",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1982,
+      "champion": "Italy",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "West Germany",
+      "score": "3–1",
+      "note": "Host: Spain"
+    },
+    {
+      "id": "world-cup-m-1986",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1986,
+      "champion": "Argentina",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "West Germany",
+      "score": "3–2",
+      "note": "Host: Mexico"
+    },
+    {
+      "id": "world-cup-m-1990",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1990,
+      "champion": "West Germany",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "Argentina",
+      "score": "1–0",
+      "note": "Host: Italy"
+    },
+    {
+      "id": "world-cup-m-1994",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1994,
+      "champion": "Brazil",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "Italy",
+      "score": "0–0; 3–2 on penalties",
+      "note": "Host: United States"
+    },
+    {
+      "id": "world-cup-m-1998",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 1998,
+      "champion": "France",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "Brazil",
+      "score": "3–0",
+      "note": "Host: France"
+    },
+    {
+      "id": "world-cup-m-2002",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 2002,
+      "champion": "Brazil",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "Germany",
+      "score": "2–0",
+      "note": "Host: South Korea and Japan"
+    },
+    {
+      "id": "world-cup-m-2006",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 2006,
+      "champion": "Italy",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "France",
+      "score": "1–1; 5–3 on penalties",
+      "note": "Host: Germany"
+    },
+    {
+      "id": "world-cup-m-2010",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 2010,
+      "champion": "Spain",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "Netherlands",
+      "score": "1–0 after extra time",
+      "note": "Host: South Africa"
+    },
+    {
+      "id": "world-cup-m-2014",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 2014,
+      "champion": "Germany",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "Argentina",
+      "score": "1–0 after extra time",
+      "note": "Host: Brazil"
+    },
+    {
+      "id": "world-cup-m-2018",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 2018,
+      "champion": "France",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "Croatia",
+      "score": "4–2",
+      "note": "Host: Russia"
+    },
+    {
+      "id": "world-cup-m-2022",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 2022,
+      "champion": "Argentina",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "runnerUp": "France",
+      "score": "3–3; 4–2 on penalties",
+      "note": "Host: Qatar"
+    },
+    {
+      "id": "world-cup-m-2026",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Men",
+      "year": 2026,
+      "champion": "Spain",
+      "source": "https://www.fifa.com/en/articles/final-tournament-standings",
+      "runnerUp": "Argentina",
+      "score": "1–0 after extra time",
+      "note": "Host: Canada, Mexico and United States"
+    },
+    {
+      "id": "world-cup-w-1991",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 1991,
+      "champion": "United States",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "Norway",
+      "score": "2–1",
+      "note": "Host: China"
+    },
+    {
+      "id": "world-cup-w-1995",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 1995,
+      "champion": "Norway",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "Germany",
+      "score": "2–0",
+      "note": "Host: Sweden"
+    },
+    {
+      "id": "world-cup-w-1999",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 1999,
+      "champion": "United States",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "China",
+      "score": "0–0; 5–4 on penalties",
+      "note": "Host: United States"
+    },
+    {
+      "id": "world-cup-w-2003",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 2003,
+      "champion": "Germany",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "Sweden",
+      "score": "2–1 after extra time",
+      "note": "Host: United States"
+    },
+    {
+      "id": "world-cup-w-2007",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 2007,
+      "champion": "Germany",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "Brazil",
+      "score": "2–0",
+      "note": "Host: China"
+    },
+    {
+      "id": "world-cup-w-2011",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 2011,
+      "champion": "Japan",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "United States",
+      "score": "2–2; 3–1 on penalties",
+      "note": "Host: Germany"
+    },
+    {
+      "id": "world-cup-w-2015",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 2015,
+      "champion": "United States",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "Japan",
+      "score": "5–2",
+      "note": "Host: Canada"
+    },
+    {
+      "id": "world-cup-w-2019",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 2019,
+      "champion": "United States",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "Netherlands",
+      "score": "2–0",
+      "note": "Host: France"
+    },
+    {
+      "id": "world-cup-w-2023",
+      "sport": "FOOTBALL",
+      "event": "World Cup",
+      "division": "Women",
+      "year": 2023,
+      "champion": "Spain",
+      "source": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/womens-world-cup-all-time-ranking-teams",
+      "runnerUp": "England",
+      "score": "1–0",
+      "note": "Host: Australia and New Zealand"
+    },
+    {
+      "id": "ballon-dor-m-1956",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1956,
+      "champion": "Stanley Matthews",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1957",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1957,
+      "champion": "Alfredo Di Stéfano",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1958",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1958,
+      "champion": "Raymond Kopa",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1959",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1959,
+      "champion": "Alfredo Di Stéfano",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1960",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1960,
+      "champion": "Luis Suárez",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1961",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1961,
+      "champion": "Omar Sívori",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1962",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1962,
+      "champion": "Josef Masopust",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1963",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1963,
+      "champion": "Lev Yashin",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1964",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1964,
+      "champion": "Denis Law",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1965",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1965,
+      "champion": "Eusébio",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1966",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1966,
+      "champion": "Bobby Charlton",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1967",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1967,
+      "champion": "Flórián Albert",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1968",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1968,
+      "champion": "George Best",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1969",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1969,
+      "champion": "Gianni Rivera",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1970",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1970,
+      "champion": "Gerd Müller",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1971",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1971,
+      "champion": "Johan Cruyff",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1972",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1972,
+      "champion": "Franz Beckenbauer",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1973",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1973,
+      "champion": "Johan Cruyff",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1974",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1974,
+      "champion": "Johan Cruyff",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1975",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1975,
+      "champion": "Oleh Blokhin",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1976",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1976,
+      "champion": "Franz Beckenbauer",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1977",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1977,
+      "champion": "Allan Simonsen",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1978",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1978,
+      "champion": "Kevin Keegan",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1979",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1979,
+      "champion": "Kevin Keegan",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1980",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1980,
+      "champion": "Karl-Heinz Rummenigge",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1981",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1981,
+      "champion": "Karl-Heinz Rummenigge",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1982",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1982,
+      "champion": "Paolo Rossi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1983",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1983,
+      "champion": "Michel Platini",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1984",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1984,
+      "champion": "Michel Platini",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1985",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1985,
+      "champion": "Michel Platini",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1986",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1986,
+      "champion": "Ihor Belanov",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1987",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1987,
+      "champion": "Ruud Gullit",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1988",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1988,
+      "champion": "Marco van Basten",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1989",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1989,
+      "champion": "Marco van Basten",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1990",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1990,
+      "champion": "Lothar Matthäus",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1991",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1991,
+      "champion": "Jean-Pierre Papin",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1992",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1992,
+      "champion": "Marco van Basten",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1993",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1993,
+      "champion": "Roberto Baggio",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1994",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1994,
+      "champion": "Hristo Stoichkov",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1995",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1995,
+      "champion": "George Weah",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1996",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1996,
+      "champion": "Matthias Sammer",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1997",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1997,
+      "champion": "Ronaldo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1998",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1998,
+      "champion": "Zinédine Zidane",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-1999",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 1999,
+      "champion": "Rivaldo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2000",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2000,
+      "champion": "Luís Figo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2001",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2001,
+      "champion": "Michael Owen",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2002",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2002,
+      "champion": "Ronaldo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2003",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2003,
+      "champion": "Pavel Nedvěd",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2004",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2004,
+      "champion": "Andriy Shevchenko",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2005",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2005,
+      "champion": "Ronaldinho",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2006",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2006,
+      "champion": "Fabio Cannavaro",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2007",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2007,
+      "champion": "Kaká",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2008",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2008,
+      "champion": "Cristiano Ronaldo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2009",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2009,
+      "champion": "Lionel Messi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2010",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2010,
+      "champion": "Lionel Messi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2011",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2011,
+      "champion": "Lionel Messi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2012",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2012,
+      "champion": "Lionel Messi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2013",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2013,
+      "champion": "Cristiano Ronaldo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2014",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2014,
+      "champion": "Cristiano Ronaldo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2015",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2015,
+      "champion": "Lionel Messi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2016",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2016,
+      "champion": "Cristiano Ronaldo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2017",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2017,
+      "champion": "Cristiano Ronaldo",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2018",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2018,
+      "champion": "Luka Modrić",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2019",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2019,
+      "champion": "Lionel Messi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2021",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2021,
+      "champion": "Lionel Messi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2022",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2022,
+      "champion": "Karim Benzema",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2023",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2023,
+      "champion": "Lionel Messi",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2024",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2024,
+      "champion": "Rodri",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2025",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2025,
+      "champion": "Ousmane Dembélé",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-m-2026",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Men",
+      "year": 2026,
+      "champion": "Harry Kane",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-w-2018",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Women",
+      "year": 2018,
+      "champion": "Ada Hegerberg",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-w-2019",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Women",
+      "year": 2019,
+      "champion": "Megan Rapinoe",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-w-2021",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Women",
+      "year": 2021,
+      "champion": "Alexia Putellas",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-w-2022",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Women",
+      "year": 2022,
+      "champion": "Alexia Putellas",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-w-2023",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Women",
+      "year": 2023,
+      "champion": "Aitana Bonmatí",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-w-2024",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Women",
+      "year": 2024,
+      "champion": "Aitana Bonmatí",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-w-2025",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Women",
+      "year": 2025,
+      "champion": "Aitana Bonmatí",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "ballon-dor-w-2026",
+      "sport": "FOOTBALL",
+      "event": "Ballon d’Or",
+      "division": "Women",
+      "year": 2026,
+      "champion": "Alexia Putellas",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/"
+    },
+    {
+      "id": "mr-olympia-1965",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1965,
+      "champion": "Larry Scott",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1966",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1966,
+      "champion": "Larry Scott",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1967",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1967,
+      "champion": "Sergio Oliva",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1968",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1968,
+      "champion": "Sergio Oliva",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1969",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1969,
+      "champion": "Sergio Oliva",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1970",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1970,
+      "champion": "Arnold Schwarzenegger",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Arnold Schwarzenegger"
+    },
+    {
+      "id": "mr-olympia-1971",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1971,
+      "champion": "Arnold Schwarzenegger",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Arnold Schwarzenegger"
+    },
+    {
+      "id": "mr-olympia-1972",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1972,
+      "champion": "Arnold Schwarzenegger",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Arnold Schwarzenegger"
+    },
+    {
+      "id": "mr-olympia-1973",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1973,
+      "champion": "Arnold Schwarzenegger",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Arnold Schwarzenegger"
+    },
+    {
+      "id": "mr-olympia-1974",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1974,
+      "champion": "Arnold Schwarzenegger",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Arnold Schwarzenegger"
+    },
+    {
+      "id": "mr-olympia-1975",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1975,
+      "champion": "Arnold Schwarzenegger",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Arnold Schwarzenegger"
+    },
+    {
+      "id": "mr-olympia-1976",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1976,
+      "champion": "Franco Columbu",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1977",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1977,
+      "champion": "Frank Zane",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1978",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1978,
+      "champion": "Frank Zane",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1979",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1979,
+      "champion": "Frank Zane",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1980",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1980,
+      "champion": "Arnold Schwarzenegger",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Arnold Schwarzenegger"
+    },
+    {
+      "id": "mr-olympia-1981",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1981,
+      "champion": "Franco Columbu",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1982",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1982,
+      "champion": "Chris Dickerson",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-1983",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1983,
+      "champion": "Samir Bannout",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Samir Bannout"
+    },
+    {
+      "id": "mr-olympia-1984",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1984,
+      "champion": "Lee Haney",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Lee Haney"
+    },
+    {
+      "id": "mr-olympia-1985",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1985,
+      "champion": "Lee Haney",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Lee Haney"
+    },
+    {
+      "id": "mr-olympia-1986",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1986,
+      "champion": "Lee Haney",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Lee Haney"
+    },
+    {
+      "id": "mr-olympia-1987",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1987,
+      "champion": "Lee Haney",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Lee Haney"
+    },
+    {
+      "id": "mr-olympia-1988",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1988,
+      "champion": "Lee Haney",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Lee Haney"
+    },
+    {
+      "id": "mr-olympia-1989",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1989,
+      "champion": "Lee Haney",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Lee Haney"
+    },
+    {
+      "id": "mr-olympia-1990",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1990,
+      "champion": "Lee Haney",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Lee Haney"
+    },
+    {
+      "id": "mr-olympia-1991",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1991,
+      "champion": "Lee Haney",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Lee Haney"
+    },
+    {
+      "id": "mr-olympia-1992",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1992,
+      "champion": "Dorian Yates",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Dorian Yates"
+    },
+    {
+      "id": "mr-olympia-1993",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1993,
+      "champion": "Dorian Yates",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Dorian Yates"
+    },
+    {
+      "id": "mr-olympia-1994",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1994,
+      "champion": "Dorian Yates",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Dorian Yates"
+    },
+    {
+      "id": "mr-olympia-1995",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1995,
+      "champion": "Dorian Yates",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Dorian Yates"
+    },
+    {
+      "id": "mr-olympia-1996",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1996,
+      "champion": "Dorian Yates",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Dorian Yates"
+    },
+    {
+      "id": "mr-olympia-1997",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1997,
+      "champion": "Dorian Yates",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Dorian Yates"
+    },
+    {
+      "id": "mr-olympia-1998",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1998,
+      "champion": "Ronnie Coleman",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Ronnie Coleman"
+    },
+    {
+      "id": "mr-olympia-1999",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 1999,
+      "champion": "Ronnie Coleman",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Ronnie Coleman"
+    },
+    {
+      "id": "mr-olympia-2000",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2000,
+      "champion": "Ronnie Coleman",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Ronnie Coleman"
+    },
+    {
+      "id": "mr-olympia-2001",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2001,
+      "champion": "Ronnie Coleman",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Ronnie Coleman"
+    },
+    {
+      "id": "mr-olympia-2002",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2002,
+      "champion": "Ronnie Coleman",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Ronnie Coleman"
+    },
+    {
+      "id": "mr-olympia-2003",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2003,
+      "champion": "Ronnie Coleman",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Ronnie Coleman"
+    },
+    {
+      "id": "mr-olympia-2004",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2004,
+      "champion": "Ronnie Coleman",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Ronnie Coleman"
+    },
+    {
+      "id": "mr-olympia-2005",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2005,
+      "champion": "Ronnie Coleman",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Ronnie Coleman"
+    },
+    {
+      "id": "mr-olympia-2006",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2006,
+      "champion": "Jay Cutler",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Jay Cutler"
+    },
+    {
+      "id": "mr-olympia-2007",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2007,
+      "champion": "Jay Cutler",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Jay Cutler"
+    },
+    {
+      "id": "mr-olympia-2008",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2008,
+      "champion": "Dexter Jackson",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-2009",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2009,
+      "champion": "Jay Cutler",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Jay Cutler"
+    },
+    {
+      "id": "mr-olympia-2010",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2010,
+      "champion": "Jay Cutler",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Jay Cutler"
+    },
+    {
+      "id": "mr-olympia-2011",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2011,
+      "champion": "Phil Heath",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Phil Heath"
+    },
+    {
+      "id": "mr-olympia-2012",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2012,
+      "champion": "Phil Heath",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Phil Heath"
+    },
+    {
+      "id": "mr-olympia-2013",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2013,
+      "champion": "Phil Heath",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Phil Heath"
+    },
+    {
+      "id": "mr-olympia-2014",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2014,
+      "champion": "Phil Heath",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Phil Heath"
+    },
+    {
+      "id": "mr-olympia-2015",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2015,
+      "champion": "Phil Heath",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Phil Heath"
+    },
+    {
+      "id": "mr-olympia-2016",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2016,
+      "champion": "Phil Heath",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Phil Heath"
+    },
+    {
+      "id": "mr-olympia-2017",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2017,
+      "champion": "Phil Heath",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Phil Heath"
+    },
+    {
+      "id": "mr-olympia-2018",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2018,
+      "champion": "Shawn Rhoden",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-2019",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2019,
+      "champion": "Brandon Curry",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/",
+      "photo": "Brandon Curry"
+    },
+    {
+      "id": "mr-olympia-2020",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2020,
+      "champion": "Mamdouh Elssbiay",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-2021",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2021,
+      "champion": "Mamdouh Elssbiay",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-2022",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2022,
+      "champion": "Hadi Choopan",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-2023",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2023,
+      "champion": "Derek Lunsford",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-2024",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2024,
+      "champion": "Samson Dauda",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-2025",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2025,
+      "champion": "Derek Lunsford",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "mr-olympia-2026",
+      "sport": "BODYBUILDING",
+      "event": "Mr. Olympia",
+      "division": "Men’s open",
+      "year": 2026,
+      "champion": "Nick Walker",
+      "source": "https://fitnessvolt.com/bodybuilding/olympia-winners/mens-open-olympia-winners/"
+    },
+    {
+      "id": "ms-olympia-1980",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1980,
+      "champion": "Rachel McLish",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1981",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1981,
+      "champion": "Kike Elomaa",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Kike Elomaa"
+    },
+    {
+      "id": "ms-olympia-1982",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1982,
+      "champion": "Rachel McLish",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1983",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1983,
+      "champion": "Carla Dunlap",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1984",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1984,
+      "champion": "Cory Everson",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1985",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1985,
+      "champion": "Cory Everson",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1986",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1986,
+      "champion": "Cory Everson",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1987",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1987,
+      "champion": "Cory Everson",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1988",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1988,
+      "champion": "Cory Everson",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1989",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1989,
+      "champion": "Cory Everson",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1990",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1990,
+      "champion": "Lenda Murray",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Lenda Murray"
+    },
+    {
+      "id": "ms-olympia-1991",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1991,
+      "champion": "Lenda Murray",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Lenda Murray"
+    },
+    {
+      "id": "ms-olympia-1992",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1992,
+      "champion": "Lenda Murray",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Lenda Murray"
+    },
+    {
+      "id": "ms-olympia-1993",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1993,
+      "champion": "Lenda Murray",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Lenda Murray"
+    },
+    {
+      "id": "ms-olympia-1994",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1994,
+      "champion": "Lenda Murray",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Lenda Murray"
+    },
+    {
+      "id": "ms-olympia-1995",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1995,
+      "champion": "Lenda Murray",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Lenda Murray"
+    },
+    {
+      "id": "ms-olympia-1996",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1996,
+      "champion": "Kim Chizevsky-Nicholls",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1997",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1997,
+      "champion": "Kim Chizevsky-Nicholls",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1998",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1998,
+      "champion": "Kim Chizevsky-Nicholls",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-1999",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 1999,
+      "champion": "Kim Chizevsky-Nicholls",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-hw-2000",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2000,
+      "champion": "Valentina Chepiga",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "note": "Heavyweight winner. No overall title was awarded."
+    },
+    {
+      "id": "ms-olympia-lw-2000",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2000,
+      "champion": "Andrulla Blanchette",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "note": "Lightweight winner. No overall title was awarded."
+    },
+    {
+      "id": "ms-olympia-2001",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2001,
+      "champion": "Juliette Bergmann",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-2002",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2002,
+      "champion": "Lenda Murray",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Lenda Murray"
+    },
+    {
+      "id": "ms-olympia-2003",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2003,
+      "champion": "Lenda Murray",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Lenda Murray"
+    },
+    {
+      "id": "ms-olympia-2004",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2004,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2005",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2005,
+      "champion": "Yaxeni Oriquen-Garcia",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-2006",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2006,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2007",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2007,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2008",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2008,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2009",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2009,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2010",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2010,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2011",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2011,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2012",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2012,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2013",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2013,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2014",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2014,
+      "champion": "Iris Kyle",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/",
+      "photo": "Iris Kyle"
+    },
+    {
+      "id": "ms-olympia-2020",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2020,
+      "champion": "Andrea Shaw",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-2021",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2021,
+      "champion": "Andrea Shaw",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-2022",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2022,
+      "champion": "Andrea Shaw",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-2023",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2023,
+      "champion": "Andrea Shaw",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-2024",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2024,
+      "champion": "Andrea Shaw",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-2025",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2025,
+      "champion": "Andrea Shaw",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ms-olympia-2026",
+      "sport": "BODYBUILDING",
+      "event": "Ms. Olympia",
+      "division": "Women’s bodybuilding",
+      "year": 2026,
+      "champion": "Andrea Shaw",
+      "source": "https://fitnessvolt.com/ALL-MS-OLYMPIA-WINNERS/"
+    },
+    {
+      "id": "ao-m-2018",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2018,
+      "champion": "Roger Federer",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Marin Čilić",
+      "score": "6–2, 6–7(5), 6–3, 3–6, 6–1"
+    },
+    {
+      "id": "ao-w-2018",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2018,
+      "champion": "Caroline Wozniacki",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Simona Halep",
+      "score": "7–6(2), 3–6, 6–4"
+    },
+    {
+      "id": "rg-m-2018",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2018,
+      "champion": "Rafael Nadal",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Dominic Thiem",
+      "score": "6–4, 6–3, 6–2",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2018",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2018,
+      "champion": "Simona Halep",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Sloane Stephens",
+      "score": "3–6, 6–4, 6–1",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "wim-m-2018",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Men’s singles",
+      "year": 2018,
+      "champion": "Novak Djokovic",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Kevin Anderson",
+      "score": "6–2, 6–2, 7–6(3)"
+    },
+    {
+      "id": "wim-w-2018",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Women’s singles",
+      "year": 2018,
+      "champion": "Angelique Kerber",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Serena Williams",
+      "score": "6–3, 6–3"
+    },
+    {
+      "id": "uso-m-2018",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2018,
+      "champion": "Novak Djokovic",
+      "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
+      "runnerUp": "Juan Martín del Potro",
+      "score": "6–3, 7–6(4), 6–3"
+    },
+    {
+      "id": "uso-w-2018",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2018,
+      "champion": "Naomi Osaka",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "runnerUp": "Serena Williams",
+      "score": "6–2, 6–4"
+    },
+    {
+      "id": "ao-m-2019",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2019,
+      "champion": "Novak Djokovic",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Rafael Nadal",
+      "score": "6–3, 6–2, 6–3"
+    },
+    {
+      "id": "ao-w-2019",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2019,
+      "champion": "Naomi Osaka",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Petra Kvitová",
+      "score": "7–6(2), 5–7, 6–4"
+    },
+    {
+      "id": "rg-m-2019",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2019,
+      "champion": "Rafael Nadal",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Dominic Thiem",
+      "score": "6–3, 5–7, 6–1, 6–1",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2019",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2019,
+      "champion": "Ashleigh Barty",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Markéta Vondroušová",
+      "score": "6–1, 6–3",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "wim-m-2019",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Men’s singles",
+      "year": 2019,
+      "champion": "Novak Djokovic",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Roger Federer",
+      "score": "7–6(5), 1–6, 7–6(4), 4–6, 13–12(3)"
+    },
+    {
+      "id": "wim-w-2019",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Women’s singles",
+      "year": 2019,
+      "champion": "Simona Halep",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Serena Williams",
+      "score": "6–2, 6–2"
+    },
+    {
+      "id": "uso-m-2019",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2019,
+      "champion": "Rafael Nadal",
+      "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
+      "runnerUp": "Daniil Medvedev",
+      "score": "7–5, 6–3, 5–7, 4–6, 6–4"
+    },
+    {
+      "id": "uso-w-2019",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2019,
+      "champion": "Bianca Andreescu",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "runnerUp": "Serena Williams",
+      "score": "6–3, 7–5"
+    },
+    {
+      "id": "ao-m-2020",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2020,
+      "champion": "Novak Djokovic",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Dominic Thiem",
+      "score": "6–4, 4–6, 2–6, 6–3, 6–4"
+    },
+    {
+      "id": "ao-w-2020",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2020,
+      "champion": "Sofia Kenin",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Garbiñe Muguruza",
+      "score": "4–6, 6–2, 6–2"
+    },
+    {
+      "id": "rg-m-2020",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2020,
+      "champion": "Rafael Nadal",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Novak Djokovic",
+      "score": "6–0, 6–2, 7–5",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2020",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2020,
+      "champion": "Iga Świątek",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Sofia Kenin",
+      "score": "6–4, 6–1",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "uso-m-2020",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2020,
+      "champion": "Dominic Thiem",
+      "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
+      "runnerUp": "Alexander Zverev",
+      "score": "2–6, 4–6, 6–4, 6–3, 7–6(6)"
+    },
+    {
+      "id": "uso-w-2020",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2020,
+      "champion": "Naomi Osaka",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "runnerUp": "Victoria Azarenka",
+      "score": "1–6, 6–3, 6–3"
+    },
+    {
+      "id": "ao-m-2021",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2021,
+      "champion": "Novak Djokovic",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Daniil Medvedev",
+      "score": "7–5, 6–2, 6–2"
+    },
+    {
+      "id": "ao-w-2021",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2021,
+      "champion": "Naomi Osaka",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Jennifer Brady",
+      "score": "6–4, 6–3"
+    },
+    {
+      "id": "rg-m-2021",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2021,
+      "champion": "Novak Djokovic",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Stefanos Tsitsipas",
+      "score": "6–7(6), 2–6, 6–3, 6–2, 6–4",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2021",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2021,
+      "champion": "Barbora Krejčíková",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Anastasia Pavlyuchenkova",
+      "score": "6–1, 2–6, 6–4",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "wim-m-2021",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Men’s singles",
+      "year": 2021,
+      "champion": "Novak Djokovic",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Matteo Berrettini",
+      "score": "6–7(4), 6–4, 6–4, 6–3"
+    },
+    {
+      "id": "wim-w-2021",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Women’s singles",
+      "year": 2021,
+      "champion": "Ashleigh Barty",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Karolína Plíšková",
+      "score": "6–3, 6–7(4), 6–3"
+    },
+    {
+      "id": "uso-m-2021",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2021,
+      "champion": "Daniil Medvedev",
+      "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
+      "runnerUp": "Novak Djokovic",
+      "score": "6–4, 6–4, 6–4"
+    },
+    {
+      "id": "uso-w-2021",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2021,
+      "champion": "Emma Raducanu",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "runnerUp": "Leylah Fernandez",
+      "score": "6–4, 6–3"
+    },
+    {
+      "id": "ao-m-2022",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2022,
+      "champion": "Rafael Nadal",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Daniil Medvedev",
+      "score": "2–6, 6–7(5), 6–4, 6–4, 7–5"
+    },
+    {
+      "id": "ao-w-2022",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2022,
+      "champion": "Ashleigh Barty",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Danielle Collins",
+      "score": "6–3, 7–6(2)"
+    },
+    {
+      "id": "rg-m-2022",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2022,
+      "champion": "Rafael Nadal",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Casper Ruud",
+      "score": "6–3, 6–3, 6–0",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2022",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2022,
+      "champion": "Iga Świątek",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Coco Gauff",
+      "score": "6–1, 6–3",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "wim-m-2022",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Men’s singles",
+      "year": 2022,
+      "champion": "Novak Djokovic",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Nick Kyrgios",
+      "score": "4–6, 6–3, 6–4, 7–6(3)"
+    },
+    {
+      "id": "wim-w-2022",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Women’s singles",
+      "year": 2022,
+      "champion": "Elena Rybakina",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Ons Jabeur",
+      "score": "3–6, 6–2, 6–2"
+    },
+    {
+      "id": "uso-m-2022",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2022,
+      "champion": "Carlos Alcaraz",
+      "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
+      "runnerUp": "Casper Ruud",
+      "score": "6–4, 2–6, 7–6(1), 6–3"
+    },
+    {
+      "id": "uso-w-2022",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2022,
+      "champion": "Iga Świątek",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "runnerUp": "Ons Jabeur",
+      "score": "6–2, 7–6(5)"
+    },
+    {
+      "id": "ao-m-2023",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2023,
+      "champion": "Novak Djokovic",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Stefanos Tsitsipas",
+      "score": "6–3, 7–6(4), 7–6(5)"
+    },
+    {
+      "id": "ao-w-2023",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2023,
+      "champion": "Aryna Sabalenka",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Elena Rybakina",
+      "score": "4–6, 6–3, 6–4"
+    },
+    {
+      "id": "rg-m-2023",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2023,
+      "champion": "Novak Djokovic",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Casper Ruud",
+      "score": "7–6(1), 6–3, 7–5",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2023",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2023,
+      "champion": "Iga Świątek",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Karolína Muchová",
+      "score": "6–2, 5–7, 6–4",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "wim-m-2023",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Men’s singles",
+      "year": 2023,
+      "champion": "Carlos Alcaraz",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Novak Djokovic",
+      "score": "1–6, 7–6(6), 6–1, 3–6, 6–4"
+    },
+    {
+      "id": "wim-w-2023",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Women’s singles",
+      "year": 2023,
+      "champion": "Markéta Vondroušová",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Ons Jabeur",
+      "score": "6–4, 6–4"
+    },
+    {
+      "id": "uso-m-2023",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2023,
+      "champion": "Novak Djokovic",
+      "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
+      "runnerUp": "Daniil Medvedev",
+      "score": "6–3, 7–6(5), 6–3"
+    },
+    {
+      "id": "uso-w-2023",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2023,
+      "champion": "Coco Gauff",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "runnerUp": "Aryna Sabalenka",
+      "score": "2–6, 6–3, 6–2"
+    },
+    {
+      "id": "ao-m-2024",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2024,
+      "champion": "Jannik Sinner",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Daniil Medvedev",
+      "score": "3–6, 3–6, 6–4, 6–4, 6–3"
+    },
+    {
+      "id": "ao-w-2024",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2024,
+      "champion": "Aryna Sabalenka",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Zheng Qinwen",
+      "score": "6–3, 6–2"
+    },
+    {
+      "id": "rg-m-2024",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2024,
+      "champion": "Carlos Alcaraz",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Alexander Zverev",
+      "score": "6–3, 2–6, 5–7, 6–1, 6–2",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2024",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2024,
+      "champion": "Iga Świątek",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Jasmine Paolini",
+      "score": "6–2, 6–1",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "wim-m-2024",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Men’s singles",
+      "year": 2024,
+      "champion": "Carlos Alcaraz",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Novak Djokovic",
+      "score": "6–2, 6–2, 7–6(4)"
+    },
+    {
+      "id": "wim-w-2024",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Women’s singles",
+      "year": 2024,
+      "champion": "Barbora Krejčíková",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Jasmine Paolini",
+      "score": "6–2, 2–6, 6–4"
+    },
+    {
+      "id": "uso-m-2024",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2024,
+      "champion": "Jannik Sinner",
+      "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
+      "runnerUp": "Taylor Fritz",
+      "score": "6–3, 6–4, 7–5"
+    },
+    {
+      "id": "uso-w-2024",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2024,
+      "champion": "Aryna Sabalenka",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "runnerUp": "Jessica Pegula",
+      "score": "7–5, 7–5"
+    },
+    {
+      "id": "ao-m-2025",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2025,
+      "champion": "Jannik Sinner",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Alexander Zverev",
+      "score": "6–3, 7–6(4), 6–3"
+    },
+    {
+      "id": "ao-w-2025",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2025,
+      "champion": "Madison Keys",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Aryna Sabalenka",
+      "score": "6–3, 2–6, 7–5"
+    },
+    {
+      "id": "rg-m-2025",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2025,
+      "champion": "Carlos Alcaraz",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Jannik Sinner",
+      "score": "4–6, 6–7(4), 6–4, 7–6(3), 7–6(10–2)",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2025",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2025,
+      "champion": "Coco Gauff",
+      "source": "https://www.rolandgarros.com/en-us/palmares",
+      "runnerUp": "Aryna Sabalenka",
+      "score": "6–7(5), 6–2, 6–4",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "wim-m-2025",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Men’s singles",
+      "year": 2025,
+      "champion": "Jannik Sinner",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Carlos Alcaraz",
+      "score": "4–6, 6–4, 6–4, 6–4"
+    },
+    {
+      "id": "wim-w-2025",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Women’s singles",
+      "year": 2025,
+      "champion": "Iga Świątek",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Amanda Anisimova",
+      "score": "6–0, 6–0"
+    },
+    {
+      "id": "uso-m-2025",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2025,
+      "champion": "Carlos Alcaraz",
+      "source": "https://www.usopen.org/en_US/visit/history/mschamps.html",
+      "runnerUp": "Jannik Sinner",
+      "score": "6–2, 3–6, 6–1, 6–4"
+    },
+    {
+      "id": "uso-w-2025",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2025,
+      "champion": "Aryna Sabalenka",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "runnerUp": "Amanda Anisimova",
+      "score": "6–3, 7–6(3)"
+    },
+    {
+      "id": "ao-m-2026",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Men’s singles",
+      "year": 2026,
+      "champion": "Carlos Alcaraz",
+      "source": "https://ausopen.com/history/honour-roll/mens-singles",
+      "runnerUp": "Novak Djokovic",
+      "score": "2–6, 6–2, 6–3, 7–5"
+    },
+    {
+      "id": "ao-w-2026",
+      "sport": "TENNIS",
+      "event": "Australian Open",
+      "division": "Women’s singles",
+      "year": 2026,
+      "champion": "Elena Rybakina",
+      "source": "https://ausopen.com/history/honour-roll/womens-singles",
+      "runnerUp": "Aryna Sabalenka",
+      "score": "6–4, 4–6, 6–4"
+    },
+    {
+      "id": "rg-m-2026",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Men’s singles",
+      "year": 2026,
+      "champion": "Alexander Zverev",
+      "source": "https://www.atptour.com/en/news/zverev-cobolli-roland-garros-2026-final-report",
+      "runnerUp": "Flavio Cobolli",
+      "score": "6–1, 4–6, 6–4, 6–7(5), 6–1",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "rg-w-2026",
+      "sport": "TENNIS",
+      "event": "Roland Garros",
+      "division": "Women’s singles",
+      "year": 2026,
+      "champion": "Mirra Andreeva",
+      "source": "https://www.wtatennis.com/news/4515090/mirras-moment-andreeva-conquers-roland-garros-for-first-grand-slam-title",
+      "runnerUp": "Maja Chwalińska",
+      "score": "6–3, 6–2",
+      "note": "Also known as the French Open."
+    },
+    {
+      "id": "wim-m-2026",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Men’s singles",
+      "year": 2026,
+      "champion": "Jannik Sinner",
+      "source": "https://www.wimbledon.com/en_GB/roll_of_honour/index.html",
+      "runnerUp": "Alexander Zverev",
+      "score": "6–7(7), 7–6(2), 6–3, 6–4"
+    },
+    {
+      "id": "wim-w-2026",
+      "sport": "TENNIS",
+      "event": "Wimbledon",
+      "division": "Women’s singles",
+      "year": 2026,
+      "champion": "Linda Nosková",
+      "source": "https://www.wtatennis.com/news/4533700/at-21-linda-noskova-caps-brilliant-fortnight-to-become-youngest-wimbledon-champion-in-15-years-defeats-karolina-muchova",
+      "runnerUp": "Karolína Muchová",
+      "score": "6–2, 5–7, 6–3"
+    },
+    {
+      "id": "uso-m-2026",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Men’s singles",
+      "year": 2026,
+      "champion": "Alexander Zverev",
+      "source": "https://www.usopen.org/amp/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html",
+      "runnerUp": "Ben Shelton",
+      "score": "6–3, 7–6(2), 5–7, 6–2"
+    },
+    {
+      "id": "uso-w-2026",
+      "sport": "TENNIS",
+      "event": "US Open",
+      "division": "Women’s singles",
+      "year": 2026,
+      "champion": "Elena Rybakina",
+      "source": "https://www.usopen.org/amp/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html",
+      "runnerUp": "Aryna Sabalenka",
+      "score": "6–4, 5–7, 6–2"
+    }
+  ]
+}
