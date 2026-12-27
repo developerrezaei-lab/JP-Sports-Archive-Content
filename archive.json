@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "photos": {
     "Lenda Murray": {
       "path": "photos/lenda-murray.jpg",
@@ -100,6 +100,42 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "changes": "Still from the published training video. Resized for the archive."
+    },
+    "Megan Rapinoe": {
+      "path": "photos/megan-rapinoe.jpg",
+      "title": "Megan Rapinoe (May 2019) (cropped).jpg",
+      "credit": "Jamie Smed",
+      "source": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_%28May_2019%29_%28cropped%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized for the archive and cropped to fit the result header."
+    },
+    "Alexia Putellas": {
+      "path": "photos/alexia-putellas.jpg",
+      "title": "Alexia Putellas 20181311.jpg",
+      "credit": "EL Loko Foto",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexia_Putellas_20181311.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized for the archive and cropped to fit the result header."
+    },
+    "Ada Hegerberg": {
+      "path": "photos/ada-hegerberg.jpg",
+      "title": "Ada Hegerberg 2019.jpg",
+      "credit": "Steffen Prößdorf",
+      "source": "https://commons.wikimedia.org/wiki/File:Ada_Hegerberg_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Re-encoded for the archive and cropped to fit the result header."
+    },
+    "Aitana Bonmatí": {
+      "path": "photos/aitana-bonmati.jpg",
+      "title": "Aitana Bonmatí 20190421 (cropped).jpg",
+      "credit": "Sven Beyrich (El Loko Foto)",
+      "source": "https://commons.wikimedia.org/wiki/File:Aitana_Bonmat%C3%AD_20190421_%28cropped%29.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Re-encoded for the archive and cropped to fit the result header."
     }
   },
   "results": [
@@ -1226,8 +1262,16 @@
       "division": "Women",
       "year": 2018,
       "champion": "Ada Hegerberg",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Norway"
+      "source": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2018",
+      "championCountry": "Norway",
+      "award": {
+        "club": "Lyon",
+        "second": "Pernille Harder",
+        "third": "Dzsenifer Marozsán",
+        "summary": "Hegerberg won the inaugural Women's Ballon d'Or after a season in which Lyon lifted the Women's Champions League.",
+        "summarySource": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2018"
+      },
+      "photo": "Ada Hegerberg"
     },
     {
       "id": "ballon-dor-w-2019",
@@ -1236,8 +1280,17 @@
       "division": "Women",
       "year": 2019,
       "champion": "Megan Rapinoe",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "United States"
+      "source": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2019",
+      "championCountry": "United States",
+      "award": {
+        "club": "Reign FC",
+        "second": "Lucy Bronze",
+        "third": "Alex Morgan",
+        "summary": "Rapinoe helped the United States win the 2019 World Cup in France. She scored six goals and took home both the Golden Boot and Golden Ball.",
+        "summarySource": "https://www.ussoccer.com/players/r/megan-rapinoe",
+        "relatedResultId": "world-cup-w-2019"
+      },
+      "photo": "Megan Rapinoe"
     },
     {
       "id": "ballon-dor-w-2021",
@@ -1246,8 +1299,16 @@
       "division": "Women",
       "year": 2021,
       "champion": "Alexia Putellas",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Spain"
+      "source": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2021",
+      "championCountry": "Spain",
+      "award": {
+        "club": "Barcelona",
+        "second": "Jenni Hermoso",
+        "third": "Sam Kerr",
+        "summary": "Putellas won her first Ballon d'Or after helping Barcelona win the league, Spanish Cup and the club's first Women's Champions League title.",
+        "summarySource": "https://www.fcbarcelona.com/en/news/2377522"
+      },
+      "photo": "Alexia Putellas"
     },
     {
       "id": "ballon-dor-w-2022",
@@ -1256,8 +1317,16 @@
       "division": "Women",
       "year": 2022,
       "champion": "Alexia Putellas",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Spain"
+      "source": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2022",
+      "championCountry": "Spain",
+      "award": {
+        "club": "Barcelona",
+        "second": "Beth Mead",
+        "third": "Sam Kerr",
+        "summary": "Putellas became the first woman to win the award twice. Barcelona swept the domestic trophies and reached the Women's Champions League final. Putellas led that European campaign with 11 goals, the most in the competition.",
+        "summarySource": "https://www.uefa.com/womenschampionsleague/news/0278-15e37b368974-fd83aa126e7d-1000--women-s-player-of-the-year-alexia-putellas/"
+      },
+      "photo": "Alexia Putellas"
     },
     {
       "id": "ballon-dor-w-2023",
@@ -1266,8 +1335,17 @@
       "division": "Women",
       "year": 2023,
       "champion": "Aitana Bonmatí",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Spain"
+      "source": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2023",
+      "championCountry": "Spain",
+      "award": {
+        "club": "Barcelona",
+        "second": "Sam Kerr",
+        "third": "Salma Paralluelo",
+        "summary": "Bonmatí's first Ballon d'Or followed a Women's Champions League title with Barcelona and Spain's first Women's World Cup victory. She was named the World Cup's best player.",
+        "summarySource": "https://www.fifa.com/fr/tournaments/womens/womensworldcup/articles/toutes-les-laureates-du-ballon-d-or-adidas-de-la-coupe-du-monde-feminine",
+        "relatedResultId": "world-cup-w-2023"
+      },
+      "photo": "Aitana Bonmatí"
     },
     {
       "id": "ballon-dor-w-2024",
@@ -1276,8 +1354,16 @@
       "division": "Women",
       "year": 2024,
       "champion": "Aitana Bonmatí",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Spain"
+      "source": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2024",
+      "championCountry": "Spain",
+      "award": {
+        "club": "Barcelona",
+        "second": "Caroline Graham Hansen",
+        "third": "Salma Paralluelo",
+        "summary": "Bonmatí won again after scoring the opening goal of Barcelona's 2–0 Champions League final victory over Lyon.",
+        "summarySource": "https://www.uefa.com/ballondor/news/0292-1c33a7d7abcf-a78019f2af60-1000--aitana-bonmati-wins-2024-women-s-ballon-d-or/"
+      },
+      "photo": "Aitana Bonmatí"
     },
     {
       "id": "ballon-dor-w-2025",
@@ -1286,8 +1372,16 @@
       "division": "Women",
       "year": 2025,
       "champion": "Aitana Bonmatí",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Spain"
+      "source": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2025",
+      "championCountry": "Spain",
+      "award": {
+        "club": "Barcelona",
+        "second": "Mariona Caldentey",
+        "third": "Alessia Russo",
+        "summary": "Bonmatí earned a third straight award. She won a domestic treble with Barcelona and scored the extra-time goal that sent Spain through to the Women's EURO final.",
+        "summarySource": "https://www.uefa.com/womenseuro/news/029d-1ec96b619751-1db5282da758-1000--aitana-bonmati-wins-2025-women-s-ballon-d-or/"
+      },
+      "photo": "Aitana Bonmatí"
     },
     {
       "id": "ballon-dor-w-2026",
@@ -1296,8 +1390,16 @@
       "division": "Women",
       "year": 2026,
       "champion": "Alexia Putellas",
-      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000%E2%80%93ballon-d-or-laureates-who-has-won-football-s-most-presti/",
-      "championCountry": "Spain"
+      "source": "https://ballondor.com/all-rankings?category=ballon-dor-women-winners&year=2026",
+      "championCountry": "Spain",
+      "award": {
+        "club": "Barcelona / London City Lionesses",
+        "second": "Ewa Pajor",
+        "third": "Khadija Shaw",
+        "summary": "Putellas earned her third Ballon d'Or. She scored seven goals and supplied seven assists in Barcelona's title-winning 2025/26 Women's Champions League campaign.",
+        "summarySource": "https://www.uefa.com/womenschampionsleague/news/02aa-21ec463bf005-96f0689e3106-1000/"
+      },
+      "photo": "Alexia Putellas"
     },
     {
       "id": "mr-olympia-1965",
